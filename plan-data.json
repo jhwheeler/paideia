@@ -375,7 +375,8 @@
               "type": "list",
               "kind": "texts",
               "label": "First movement — Homer",
-              "items": ["Homer, Iliad", "Homer, Odyssey"]
+              "items": ["Homer, Iliad", "Homer, Odyssey",
+                                        "Κατὰ δύναμιν: Horace, Epistles I.2 — Homer reread as a teacher of conduct, clearer on the good than the philosophers: seventy-one lines of Latin to read once both epics are finished."]
             },
             {
               "type": "para",
@@ -3299,7 +3300,8 @@
               "items": [
                 "Porphyry, Life of Plotinus",
                 "A short secondary introduction to Neoplatonism",
-                "Numenius, fragments of On the Good: fr. 2 (how the Good is glimpsed), frr. 11–16 and 18 (the first god and the second), with fr. 8 (Plato as Moses speaking Attic)"
+                "Numenius, fragments of On the Good: fr. 2 (how the Good is glimpsed), frr. 11–16 and 18 (the first god and the second), with fr. 8 (Plato as Moses speaking Attic)",
+                "Κατὰ δύναμιν: Seneca, Letters 58 (Plato's ways of being) and 65 (the causes) — what a Roman Stoic of the first century knew of Platonism before Plotinus."
               ]
             },
             {
@@ -3358,7 +3360,7 @@
               "type": "para",
               "kind": "note",
               "label": "Edition and cross-reference",
-              "text": "Numenius — des Places, Numénius: Fragments (Budé), Greek with facing French. Most of On the Good survives because Eusebius quotes it (Praeparatio evangelica XI). Origen cites him with respect against Celsus (Contra Celsum I.15 and IV.51, Unit 21), and Calcidius preserves his account of matter (the Latin bridge before Unit 45)."
+              "text": "Numenius — des Places, Numénius: Fragments (Budé), Greek with facing French. Most of On the Good survives because Eusebius quotes it (Praeparatio evangelica XI). Origen cites him with respect against Celsus (Contra Celsum I.15 and IV.51, Unit 21), and Calcidius preserves his account of matter (the Latin bridge before Unit 45). Seneca — LCL 75."
             }
           ],
           "level": "cursoria"
@@ -4202,7 +4204,8 @@
                 "Evagrius of Pontus, Praktikos",
                 "Evagrius, On Prayer (De oratione)",
                 "Κατὰ δύναμιν: selections from Gnostikos and the Kephalaia Gnostika, the latter in translation only; the speculative system matters mainly as what the later tradition prunes",
-                "Κατὰ δύναμιν, alongside Evagrius: Pseudo-Macarius, Spiritual Homilies, selections (Maloney, CWS) — the καρδία-stream beside the νοῦς-stream, the two currents Symeon and Palamas will fuse, Macarius being cited throughout the Triads; Diadochus of Photice, Gnostic Chapters (Philokalia vol. 1), as the first synthesis of the two."
+                "Κατὰ δύναμιν, alongside Evagrius: Pseudo-Macarius, Spiritual Homilies, selections (Maloney, CWS) — the καρδία-stream beside the νοῦς-stream, the two currents Symeon and Palamas will fuse, Macarius being cited throughout the Triads; Diadochus of Photice, Gnostic Chapters (Philokalia vol. 1), as the first synthesis of the two.",
+                "John Cassian, Conferences IX–X, in Latin — Abba Isaac on prayer: Evagrius's teaching on pure prayer as the Latin West received it."
               ]
             },
             {
@@ -4231,7 +4234,8 @@
                 "The eight λογισμοί and the anatomy of temptation; πρακτική as the therapy of the passions.",
                 "ἀπάθεια as the flower of πρακτική and the gateway to ἀγάπη — the exact sequence Maximus will inherit and re-center on love.",
                 "Pure prayer, the νοῦς, and imageless contemplation.",
-                "Evagrius's debt to Origen and his posthumous condemnation: what the tradition kept and what it cut."
+                "Evagrius's debt to Origen and his posthumous condemnation: what the tradition kept and what it cut.",
+                "Cassian: perhaps born in Scythia Minor, today's Dobruja; trained among the monks of Egypt; writing in Gaul. Conference X opens with the quarrel over picturing God in prayer, and then gives one verse to be repeated without ceasing: Deus, in adjūtōrium meum intende (Psalm 69:2)."
               ]
             },
             {
@@ -4248,7 +4252,8 @@
                 "Is the sequence πρακτική → ἀπάθεια → ἀγάπη → γνῶσις a psychological observation, a spiritual law, or a Platonic ascent in monastic dress?",
                 "What, precisely, did the tradition condemn in Evagrianism, and does the Praktikos contain it?",
                 "How does imageless prayer relate to the Dionysian darkness of Unit 35 — the same apophasis, or a different one?",
-                "Matthew 4:1–11 has the Lord answer each temptation from Deuteronomy — the antirrhesis Evagrius will systematize. Decide whether the eight λογισμοί map onto the three temptations, or whether Evagrius's psychology reorganizes what the Gospel leaves as three."
+                "Matthew 4:1–11 has the Lord answer each temptation from Deuteronomy — the antirrhesis Evagrius will systematize. Decide whether the eight λογισμοί map onto the three temptations, or whether Evagrius's psychology reorganizes what the Gospel leaves as three.",
+                "Cassian gives the monk a verse of a Psalm for unceasing prayer; the hesychasts of Stage 15 give him the Name. What is the same in the two practices, and what changes?"
               ]
             },
             {
@@ -4272,6 +4277,12 @@
               "items": [
                 "The Praktikos is a field manual, and its first exercise is observation. Practice: watch one λογισμός for a week — noting its approach, its pretext, its hour — without fighting it and without following it. Naming precedes healing."
               ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Edition and cross-reference",
+              "text": "Cassian — Conférences VIII–XVII, SC 54 (Pichery), Latin with facing French; English in Ramsey, Ancient Christian Writers 57. He is also read in the Philokalia, vol. 1, so the Greek tradition kept him as one of its own."
             }
           ],
           "level": "cursoria"
@@ -4886,6 +4897,91 @@
               "text": "ἀπάθεια and its modern descendant; φιλαυτία before and after the age of self-care; the logoi revisited from the Greek; one dispatch per unresolved Bulgarian term."
             }
           ]
+        },
+        {
+          "id": "br-maximus-trial",
+          "kind": "unit",
+          "num": "Bridge",
+          "title": "The trial of Maximus, in Greek and in Latin",
+          "blocks": [
+            {
+              "type": "list",
+              "kind": "texts",
+              "label": "Texts",
+              "items": [
+                "The Record of the Trial (Relatio motionis), complete — Maximus before the court at Constantinople in 655.",
+                "The Dispute at Bizya (656), selections — Maximus in exile, questioned by Bishop Theodosius.",
+                "Maximus, Letter to Anastasius the monk (658) — one page.",
+                "Anastasius Bibliothecarius, his ninth-century Latin version of the Record, read in part beside the Greek."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Primary editions",
+              "text": "Allen–Neil, Maximus the Confessor and his Companions: Documents from Exile (Oxford Early Christian Texts), with English. Anastasius's Latin — Allen–Neil, CCSG 39. Κατὰ δύναμιν: Neil, Seventh-Century Popes and Martyrs (Brepols), for his Latin dossier on Pope Martin and Maximus."
+            },
+            {
+              "type": "para",
+              "kind": "intensity",
+              "label": "Greek lectio",
+              "text": "Cursoria. This is reported speech, much plainer than the Ambigua."
+            },
+            {
+              "type": "para",
+              "kind": "scripture",
+              "label": "Scripture in parallel",
+              "text": "Matthew 10:17–20 — when they deliver you up, take no thought how or what ye shall speak."
+            },
+            {
+              "type": "para",
+              "kind": "memo",
+              "label": "Ἀπὸ στήθους",
+              "text": "Maintenance of the stage's pieces."
+            },
+            {
+              "type": "list",
+              "kind": "list",
+              "label": "Focus",
+              "items": [
+                "The doctrine of the two wills (Unit 38) defended by one old monk under interrogation, and the relation of emperor to dogma that the court wants him to grant.",
+                "Rome as Maximus's ally: the Lateran council of 649 and Pope Martin, arrested before him.",
+                "Anastasius, papal librarian in the ninth century: a translator of Maximus's dossier, who also translated Greek scholia to accompany Eriugena's Latin Dionysius (Unit 57)."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "goal",
+              "label": "Goal",
+              "text": "See what Maximus's theology cost him before leaving him, and watch a first translator of his dossier at work — useful company for the Bulgarian Ambigua."
+            },
+            {
+              "type": "list",
+              "kind": "questions",
+              "label": "Questions for reflection",
+              "items": [
+                "Maximus is asked whether he alone will be saved and everyone else lost. What does his answer commit him to, and what does it decline to say?",
+                "What does a translator two centuries later, working for Rome, want this dossier to prove?"
+              ]
+            },
+            {
+              "type": "list",
+              "kind": "study",
+              "label": "Suggested textual study",
+              "items": [
+                "Take one exchange from the Record in Greek and in Anastasius's Latin. Record how he renders θέλησις, ἐνέργεια, and φύσις, then put the same lines into Bulgarian for the glossary."
+              ]
+            },
+            {
+              "type": "list",
+              "kind": "prayer",
+              "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
+              "items": [
+                "Maximus died in exile in Lazica on 13 August 662. Ask his prayers by name, and pray for someone now imprisoned for conscience."
+              ]
+            }
+          ],
+          "level": "cursoria"
         }
       ]
     },
@@ -5105,10 +5201,105 @@
       ],
       "units": [
         {
+          "id": "br-roman-school",
+          "kind": "unit",
+          "num": "Bridge",
+          "title": "The Roman school: Cicero and Vergil",
+          "blocks": [
+            {
+              "type": "list",
+              "kind": "texts",
+              "label": "Texts",
+              "items": [
+                "Cicero, Tusculan Disputations I, complete — whether death is an evil, and whether the soul survives it.",
+                "Cicero, De natura deorum II, selections — the Stoic case for providence and an ordered world.",
+                "Vergil, Aeneid VI, complete.",
+                "Vergil, Eclogue IV.",
+                "Κατὰ δύναμιν: Aeneid I, II, and IV — Troy, and the Dido for whom Augustine wept at school."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Primary editions",
+              "text": "Tusculan Disputations — LCL 141. De natura deorum — LCL 268. Vergil, Eclogues and Aeneid I–VI — LCL 63."
+            },
+            {
+              "type": "para",
+              "kind": "para",
+              "label": "Latin lectio",
+              "text": "Cursoria; Aeneid VI.679–751 stataria, and aloud."
+            },
+            {
+              "type": "para",
+              "kind": "scripture",
+              "label": "Scripture in parallel",
+              "text": "Wisdom of Solomon 3:1–9 — the souls of the righteous are in the hand of God — beside Tusculans I and Anchises' speech. Isaiah 11:1–10 beside Eclogue IV."
+            },
+            {
+              "type": "para",
+              "kind": "memo",
+              "label": "Ἀπὸ στήθους",
+              "text": "In Latin, Aeneid VI.700–702: Ter cōnātus ibī collō dare bracchia circum; ter frūstrā comprēnsa manūs effūgit imāgō, pār levibus ventīs volucrīque simillima somnō. It is the embrace of Odyssey XI.204–208, already held from Unit 1. Κατὰ δύναμιν: VI.726–727 — Spīritus intus alit, tōtamque īnfūsa per artūs mēns agitat mōlem et magnō sē corpore miscet."
+            },
+            {
+              "type": "list",
+              "kind": "list",
+              "label": "Focus",
+              "items": [
+                "Cicero as the man who gave philosophy a Latin vocabulary. In Tusculans I he sends the reader to the Phaedo and translates the Phaedrus on the self-moving soul (I.53–54).",
+                "Anchises' speech (VI.724–751): Stoic spirit and Platonic purification and rebirth in one passage. Augustine quotes it against the Platonists in the City of God (X.30 and XIV.3).",
+                "Cicero's lost Hortensius, which turned the young Augustine to philosophy (Confessions III.4), and Dido, for whom he wept (Confessions I.13).",
+                "Eclogue IV and its Christian readers, from Constantine's Oration to the Saints onward."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "goal",
+              "label": "Goal",
+              "text": "Have in the ear the two authors on whom Augustine, and every educated Latin Christian after him, was raised, and see how much Plato had already reached Rome before the Platonists of the next bridge."
+            },
+            {
+              "type": "list",
+              "kind": "questions",
+              "label": "Questions for reflection",
+              "items": [
+                "Cicero argues that death is no evil whether or not the soul survives. Does the argument need Plato at all?",
+                "Set Aeneas and Anchises beside Odysseus and Anticleia (Unit 1). What does Vergil's underworld know that Homer's does not?",
+                "Why do the souls in Anchises' speech want to return to bodies, and why does Augustine press that point against Porphyry?",
+                "Is the Christian reading of Eclogue IV an error, a use, or a discovery? Compare Justin's seeds of the Logos (Unit 16)."
+              ]
+            },
+            {
+              "type": "list",
+              "kind": "study",
+              "label": "Suggested Latin textual study",
+              "items": [
+                "Translate Aeneid VI.724–751. Mark which terms are Stoic and which Platonic, and give the Greek word behind each where you can."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "secondary",
+              "label": "Secondary reading",
+              "text": "Sabine MacCormack, The Shadows of Poetry: Vergil in the Mind of Augustine."
+            },
+            {
+              "type": "list",
+              "kind": "prayer",
+              "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
+              "items": [
+                "Aeneas asks to hold his father and cannot. Pray for your own dead by name once in this bridge, with Wisdom 3:1–9 as the reading."
+              ]
+            }
+          ],
+          "level": null
+        },
+        {
           "id": "br-latin-platonists",
           "kind": "unit",
           "num": "Bridge",
-          "title": "The Latin Platonists: Calcidius, Victorinus, Macrobius",
+          "title": "The Latin Platonists: from Apuleius to Macrobius",
           "blocks": [
             {
               "type": "list",
@@ -5118,14 +5309,15 @@
                 "Calcidius, Timaeus: his Latin translation of 27d–37c, with the commentary in selection — chapters 176–177 (providence), 276–278 (the Hebrews and Origen on the beginning of Genesis), and 295–299 (Numenius on matter).",
                 "Marius Victorinus, the three Hymns on the Trinity, complete, and Ad Candidum; κατὰ δύναμιν, Adversus Arium I.49–50.",
                 "Cicero, Somnium Scipionis (De re publica VI.9–29), complete.",
-                "Macrobius, Commentary on the Dream of Scipio, selections: I.8 (the four grades of the virtues), I.12 (the soul's descent through the spheres), I.14 (God, Mind, and Soul, with Homer's golden chain)."
+                "Macrobius, Commentary on the Dream of Scipio, selections: I.8 (the four grades of the virtues), I.12 (the soul's descent through the spheres), I.14 (God, Mind, and Soul, with Homer's golden chain).",
+                "Κατὰ δύναμιν: Apuleius, De deo Socratis, complete — the daemons as go-betweens of gods and men. Read it first if it is read at all: it is the earliest text here, and Augustine argues against it by name in City of God VIII–IX (Unit 45)."
               ]
             },
             {
               "type": "para",
               "kind": "note",
               "label": "Primary editions",
-              "text": "Calcidius — Magee, On Plato's Timaeus (DOML 41), Latin with facing English. Victorinus — SC 68–69 (Henry–Hadot), Latin with facing French. Cicero — LCL 213. Macrobius — Armisen-Marchetti's Budé, Latin with facing French; Stahl's English (Columbia)."
+              "text": "Calcidius — Magee, On Plato's Timaeus (DOML 41), Latin with facing English. Victorinus — SC 68–69 (Henry–Hadot), Latin with facing French. Cicero — LCL 213. Macrobius — Armisen-Marchetti's Budé, Latin with facing French; Stahl's English (Columbia). Apuleius — LCL 534 (Jones)."
             },
             {
               "type": "para",
@@ -7447,6 +7639,10 @@
               "t": "Homer, Odyssey — LCL 104–105 (Murray)."
             },
             {
+              "id": "horace-epistles",
+              "t": "Horace, Epistles I.2 (optional) — LCL 194."
+            },
+            {
               "id": "hesiod-theogony-works-days",
               "t": "Hesiod, Theogony and Works and Days, with the Homeric Hymns — LCL 57 (Evelyn-White)."
             },
@@ -7650,6 +7846,10 @@
             {
               "id": "numenius-fragments",
               "t": "Numenius, fragments — des Places, Numénius: Fragments (Budé), Greek with facing French."
+            },
+            {
+              "id": "seneca-letters-58-65",
+              "t": "Seneca, Letters 58 and 65 (optional) — LCL 75."
             }
           ]
         },
@@ -7725,6 +7925,10 @@
               "t": "Evagrius, On Prayer — Chapitres sur la prière, SC 589 (Géhin)."
             },
             {
+              "id": "cassian-conferences",
+              "t": "John Cassian, Conferences IX–X — SC 54 (Pichery); Ramsey, Ancient Christian Writers 57."
+            },
+            {
               "id": "cyril-unity-christ",
               "t": "Cyril of Alexandria, On the Unity of Christ — Deux dialogues christologiques, SC 97."
             },
@@ -7776,6 +7980,21 @@
         {
           "type": "list",
           "kind": "library",
+          "label": "Bridge: Stages 12–13",
+          "items": [
+            {
+              "id": "maximus-documents-exile",
+              "t": "Maximus, documents of the trial and exile — Allen–Neil, Maximus the Confessor and his Companions (Oxford Early Christian Texts)."
+            },
+            {
+              "id": "anastasius-bibliothecarius",
+              "t": "Anastasius Bibliothecarius, Latin version of the same — Allen–Neil, CCSG 39; Neil, Seventh-Century Popes and Martyrs (optional)."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "kind": "library",
           "label": "Stage 13",
           "items": [
             {
@@ -7806,6 +8025,18 @@
           "label": "Bridge: Stages 13–14",
           "items": [
             {
+              "id": "cicero-tusculans",
+              "t": "Cicero, Tusculan Disputations — LCL 141."
+            },
+            {
+              "id": "cicero-natura-deorum",
+              "t": "Cicero, De natura deorum — LCL 268."
+            },
+            {
+              "id": "vergil-eclogues-aeneid",
+              "t": "Vergil, Eclogues and Aeneid I–VI — LCL 63."
+            },
+            {
               "id": "calcidius-timaeus",
               "t": "Calcidius, On Plato's Timaeus — Magee, DOML 41, Latin with facing English."
             },
@@ -7820,6 +8051,10 @@
             {
               "id": "macrobius-somnium-scipionis",
               "t": "Macrobius, Commentary on the Dream of Scipio — Armisen-Marchetti (Budé, 2 vols), Latin with facing French; Stahl's English (Columbia)."
+            },
+            {
+              "id": "apuleius-de-deo-socratis",
+              "t": "Apuleius, De deo Socratis (optional) — LCL 534 (Jones)."
             }
           ]
         },
@@ -8359,6 +8594,10 @@
             {
               "id": "sec-s10-o-donnell",
               "t": "O'Donnell, Cassiodorus."
+            },
+            {
+              "id": "sec-s10-maccormack",
+              "t": "MacCormack, The Shadows of Poetry: Vergil in the Mind of Augustine (bridge, Stages 13–14)."
             },
             {
               "id": "sec-s10-gersh",
