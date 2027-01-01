@@ -6924,6 +6924,85 @@
           ]
         },
         {
+          "id": "br-boehme",
+          "kind": "unit",
+          "num": "Bridge",
+          "title": "Jacob Boehme: the Ungrund and the Virgin Sophia",
+          "blocks": [
+            {
+              "type": "list",
+              "kind": "texts",
+              "label": "Texts",
+              "items": [
+                "Boehme, The Way to Christ: Of True Repentance, with the soul's courtship of the Virgin Sophia, and The Supersensual Life.",
+                "Boehme, Mysterium pansophicum (the Fundamental Report, 1620), complete — very short, and the clearest place to meet the Ungrund.",
+                "Κατὰ δύναμιν: Berdyaev's two studies of Boehme in Put' (1930), on the Ungrund and freedom and on Sophia — the Russian reception at its most favourable."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Editions",
+              "text": "The Way to Christ — Erb (Classics of Western Spirituality). Mysterium pansophicum — in Weeks's Aurora (Brill, 2013), German with facing English. Read in English; the German is there for the key terms."
+            },
+            {
+              "type": "para",
+              "kind": "scripture",
+              "label": "Scripture in parallel",
+              "text": "1 Corinthians 2:6–16 — the hidden wisdom, and the Spirit who searches τὰ βάθη τοῦ θεοῦ; Wisdom of Solomon 8:2–9 — Wisdom loved and sought as a bride."
+            },
+            {
+              "type": "para",
+              "kind": "memo",
+              "label": "Ἀπὸ στήθους",
+              "text": "1 Corinthians 2:10 in Greek."
+            },
+            {
+              "type": "list",
+              "kind": "list",
+              "label": "Focus",
+              "items": [
+                "Boehme (1575–1624), Lutheran shoemaker of Görlitz: a lay visionary writing without Greek or Latin schooling, in language taken from Scripture, alchemy, and craft.",
+                "The Ungrund: an eternal nothing that craves to become something. Compare the divine Nothing of Dionysius and Eriugena (Units 34 and 57), which is excess, not lack.",
+                "The Virgin Sophia as mirror of God and bride of the soul: the nearest Western source for the figure Solovyov meets in Unit 62.",
+                "The line of transmission: Boehme to Baader and Schelling, and through them to Solovyov, Berdyaev, and Bulgakov."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "goal",
+              "label": "Goal",
+              "text": "Know at first hand the source that Unit 62 names among Solovyov's mediators, so that the charge of a gnostic pedigree in Unit 64 can be weighed from Boehme's own words."
+            },
+            {
+              "type": "list",
+              "kind": "questions",
+              "label": "Questions for reflection",
+              "items": [
+                "Does the Ungrund deepen the apophatic tradition, or replace a God beyond being with a God who comes to be?",
+                "If light needs darkness in order to be revealed, can evil still be a privation, as it is for Dionysius and Maximus?",
+                "Set Boehme's Sophia beside the dossier of Unit 60. Which of her features come from the Wisdom books, and which do not?",
+                "By the criteria of Unit 51, how should a vision like Boehme's be tested?"
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "secondary",
+              "label": "Secondary reading",
+              "text": "Andrew Weeks, Boehme: An Intellectual Biography — the historical setting. Alexandre Koyré, La philosophie de Jacob Boehme — the philosophical reconstruction."
+            },
+            {
+              "type": "list",
+              "kind": "prayer",
+              "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
+              "items": [
+                "Read Wisdom of Solomon 9, Solomon's prayer for Wisdom, once as your own prayer. Keep the ordinary rule unchanged; Boehme's prayers are read here as texts."
+              ]
+            }
+          ],
+          "level": null
+        },
+        {
           "id": "u62",
           "kind": "unit",
           "num": "Unit 62",
@@ -7956,6 +8035,18 @@
               "t": "Cusa — Heidelberg Opera omnia, Bond (CWS), Hopkins online."
             },
             {
+              "id": "boehme-way-to-christ",
+              "t": "Boehme, The Way to Christ — Erb (Classics of Western Spirituality)."
+            },
+            {
+              "id": "boehme-mysterium-pansophicum",
+              "t": "Boehme, Mysterium pansophicum — in Weeks, Aurora (Brill, 2013), German with facing English."
+            },
+            {
+              "id": "berdyaev-boehme-studies",
+              "t": "Berdyaev, two studies of Boehme, Put' (1930) (optional)."
+            },
+            {
               "id": "solovyov-lectures-divine-humanity",
               "t": "Solovyov, Lectures on Divine Humanity — Jakim (Lindisfarne); the Cerf Leçons."
             },
@@ -8379,6 +8470,14 @@
             },
             { "id": "sec-s13-nichols", "t": "Nichols, Wisdom from Above." },
             { "id": "sec-s13-kornblatt", "t": "Kornblatt, Divine Sophia." },
+            {
+              "id": "sec-s13-weeks",
+              "t": "Weeks, Boehme: An Intellectual Biography (bridge before Unit 62)."
+            },
+            {
+              "id": "sec-s13-koyre",
+              "t": "Koyré, La philosophie de Jacob Boehme (bridge before Unit 62)."
+            },
             {
               "id": "sec-s13-lossky",
               "t": "Lossky, Théologie négative et connaissance de Dieu chez Maître Eckhart (at the Unit 61 satellite)."
