@@ -1,7 +1,7 @@
 {
   "title": "Paideia",
   "subtitle": "Seeds of the Logos",
-  "version": "August 2026 · v8.1",
+  "version": "January 2027 · v8.2",
   "front": [
     {
       "id": "doc0",
@@ -375,7 +375,8 @@
               "type": "list",
               "kind": "texts",
               "label": "First movement — Homer",
-              "items": ["Homer, Iliad", "Homer, Odyssey"]
+              "items": ["Homer, Iliad", "Homer, Odyssey",
+                                        "Κατὰ δύναμιν: Horace, Epistles I.2 — Homer reread as a teacher of conduct, clearer on the good than the philosophers: seventy-one lines of Latin to read once both epics are finished."]
             },
             {
               "type": "para",
@@ -3298,7 +3299,9 @@
               "label": "Texts",
               "items": [
                 "Porphyry, Life of Plotinus",
-                "A short secondary introduction to Neoplatonism"
+                "A short secondary introduction to Neoplatonism",
+                "Numenius, fragments of On the Good: fr. 2 (how the Good is glimpsed), frr. 11–16 and 18 (the first god and the second), with fr. 8 (Plato as Moses speaking Attic)",
+                "Κατὰ δύναμιν: Seneca, Letters 58 (Plato's ways of being) and 65 (the causes) — what a Roman Stoic of the first century knew of Platonism before Plotinus."
               ]
             },
             {
@@ -3324,7 +3327,8 @@
               "kind": "list",
               "label": "Focus",
               "items": [
-                "Plotinus' life, the structure of the Enneads, and the One-Nous-Soul triad."
+                "Plotinus' life, the structure of the Enneads, and the One-Nous-Soul triad.",
+                "Numenius of Apamea (second century), read in Plotinus's own seminar: a first god at rest and a second who makes the world. Porphyry reports the charge that Plotinus took his doctrine from him (Life 14 and 17–18)."
               ]
             },
             {
@@ -3340,7 +3344,8 @@
               "items": [
                 "How does Porphyry construct Plotinus as a philosophical holy man, and what conventions shape that portrait?",
                 "Where do the philosopher's life and the saint's life overlap, and where do their governing ends differ?",
-                "How should biography influence the interpretation of a highly systematic metaphysics?"
+                "How should biography influence the interpretation of a highly systematic metaphysics?",
+                "Set Numenius's two gods beside Plotinus's One and Intellect: what has Plotinus changed, and was the charge of borrowing fair?"
               ]
             },
             {
@@ -3350,6 +3355,12 @@
               "items": [
                 "Porphyry writes his master's life as pagan hagiography. Read one short Orthodox vita alongside it — Antony will still be fresh from Unit 22 — and compare the two ends toward which each life is told."
               ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Edition and cross-reference",
+              "text": "Numenius — des Places, Numénius: Fragments (Budé), Greek with facing French. Most of On the Good survives because Eusebius quotes it (Praeparatio evangelica XI). Origen cites him with respect against Celsus (Contra Celsum I.15 and IV.51, Unit 21), and Calcidius preserves his account of matter (the Latin bridge before Unit 45). Seneca — LCL 75."
             }
           ],
           "level": "cursoria"
@@ -3600,6 +3611,97 @@
               "text": "can the One love? — personality, reciprocity, and transcendence in Plotinus and Christian theology; Plotinus's last words — a single reported sentence as a whole metaphysics; the krater and the font; magnum miraculum est homo — Pico's borrowed thunder; a paganized Gospel? — Dodd, Büchli, and the direction of breath; Hermes on the cathedral floor — prisca theologia and Casaubon's philology."
             }
           ]
+        },
+        {
+          "id": "br-iamblichus",
+          "kind": "unit",
+          "num": "Bridge",
+          "title": "Iamblichus: theurgy, between Plotinus and Dionysius",
+          "blocks": [
+            {
+              "type": "list",
+              "kind": "texts",
+              "label": "Texts",
+              "items": [
+                "Iamblichus, De mysteriis, selections: I.11–12 and I.15 (invocation and prayer); II.11 (what unites the theurgist to the gods); V.26 (the degrees of prayer); VIII.1–5 (the theology ascribed to Hermes).",
+                "Κατὰ δύναμιν: the fragments of his De anima, on whether any part of the soul remains above — his open disagreement with Plotinus."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Primary edition",
+              "text": "Clarke–Dillon–Hershbell, Iamblichus: De mysteriis (SBL, Writings from the Greco-Roman World 4) — des Places's Greek with facing English. For the De anima, Finamore–Dillon (Brill)."
+            },
+            {
+              "type": "para",
+              "kind": "intensity",
+              "label": "Greek lectio",
+              "text": "Cursoria; II.11 stataria."
+            },
+            {
+              "type": "para",
+              "kind": "scripture",
+              "label": "Scripture in parallel",
+              "text": "Romans 8:26–27 — we do not know how to pray as we ought, and the Spirit intercedes στεναγμοῖς ἀλαλήτοις — beside II.11 and V.26."
+            },
+            {
+              "type": "para",
+              "kind": "memo",
+              "label": "Ἀπὸ στήθους",
+              "text": "One sentence, De mysteriis II.11: οὐδὲ γὰρ ἡ ἔννοια συνάπτει τοῖς θεοῖς τοὺς θεουργούς."
+            },
+            {
+              "type": "list",
+              "kind": "list",
+              "label": "Focus",
+              "items": [
+                "The De mysteriis as a reply, under the name of the Egyptian priest Abammon, to Porphyry's Letter to Anebo: the student of Plotinus answered by the next generation.",
+                "Plotinus holds that something of the soul never descends (Ennead IV.8.8, Unit 31); Iamblichus holds that the whole soul descends, and therefore needs help it cannot give itself.",
+                "Symbols and rites that act by divine power rather than by the worshipper's understanding of them.",
+                "The Hermetic material of Unit 27, now cited as an authority by a school philosopher."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "goal",
+              "label": "Goal",
+              "text": "Understand why later Neoplatonism, Proclus included, gave ritual a place beside contemplation, so that θεουργία in Dionysius (Units 35–36) is met as a word with a history."
+            },
+            {
+              "type": "list",
+              "kind": "questions",
+              "label": "Questions for reflection",
+              "items": [
+                "If the soul is wholly descended, what becomes of the Plotinian ascent?",
+                "Iamblichus says that the rites work without our understanding them. How does a Christian account of the sacraments differ, and where does it sound the same?",
+                "Dionysius keeps the word θεουργία and applies it to the works of God and of Christ. Is that a borrowing, a correction, or both? Keep the answer for Unit 36."
+              ]
+            },
+            {
+              "type": "list",
+              "kind": "study",
+              "label": "Suggested Greek textual study",
+              "items": [
+                "Translate De mysteriis II.11 from οὐδὲ γὰρ ἡ ἔννοια to τὴν θεουργικὴν ἕνωσιν; list the vocabulary of union, symbol, and the ineffable, and mark each word again when it returns in the Mystical Theology and the Ecclesiastical Hierarchy."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "secondary",
+              "label": "Secondary reading",
+              "text": "Gregory Shaw, Theurgy and the Soul: The Neoplatonism of Iamblichus — the sympathetic reconstruction; read it beside Golitzin and Perl at Unit 34."
+            },
+            {
+              "type": "list",
+              "kind": "prayer",
+              "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
+              "items": [
+                "Read Romans 8:26–27 slowly before prayer once in this bridge. The help Iamblichus looks for in the rite, Paul names as the Spirit."
+              ]
+            }
+          ],
+          "level": "cursoria"
         }
       ]
     },
@@ -4102,7 +4204,8 @@
                 "Evagrius of Pontus, Praktikos",
                 "Evagrius, On Prayer (De oratione)",
                 "Κατὰ δύναμιν: selections from Gnostikos and the Kephalaia Gnostika, the latter in translation only; the speculative system matters mainly as what the later tradition prunes",
-                "Κατὰ δύναμιν, alongside Evagrius: Pseudo-Macarius, Spiritual Homilies, selections (Maloney, CWS) — the καρδία-stream beside the νοῦς-stream, the two currents Symeon and Palamas will fuse, Macarius being cited throughout the Triads; Diadochus of Photice, Gnostic Chapters (Philokalia vol. 1), as the first synthesis of the two."
+                "Κατὰ δύναμιν, alongside Evagrius: Pseudo-Macarius, Spiritual Homilies, selections (Maloney, CWS) — the καρδία-stream beside the νοῦς-stream, the two currents Symeon and Palamas will fuse, Macarius being cited throughout the Triads; Diadochus of Photice, Gnostic Chapters (Philokalia vol. 1), as the first synthesis of the two.",
+                "John Cassian, Conferences IX–X, in Latin — Abba Isaac on prayer: Evagrius's teaching on pure prayer as the Latin West received it."
               ]
             },
             {
@@ -4131,7 +4234,8 @@
                 "The eight λογισμοί and the anatomy of temptation; πρακτική as the therapy of the passions.",
                 "ἀπάθεια as the flower of πρακτική and the gateway to ἀγάπη — the exact sequence Maximus will inherit and re-center on love.",
                 "Pure prayer, the νοῦς, and imageless contemplation.",
-                "Evagrius's debt to Origen and his posthumous condemnation: what the tradition kept and what it cut."
+                "Evagrius's debt to Origen and his posthumous condemnation: what the tradition kept and what it cut.",
+                "Cassian: perhaps born in Scythia Minor, today's Dobruja; trained among the monks of Egypt; writing in Gaul. Conference X opens with the quarrel over picturing God in prayer, and then gives one verse to be repeated without ceasing: Deus, in adjūtōrium meum intende (Psalm 69:2)."
               ]
             },
             {
@@ -4148,7 +4252,8 @@
                 "Is the sequence πρακτική → ἀπάθεια → ἀγάπη → γνῶσις a psychological observation, a spiritual law, or a Platonic ascent in monastic dress?",
                 "What, precisely, did the tradition condemn in Evagrianism, and does the Praktikos contain it?",
                 "How does imageless prayer relate to the Dionysian darkness of Unit 35 — the same apophasis, or a different one?",
-                "Matthew 4:1–11 has the Lord answer each temptation from Deuteronomy — the antirrhesis Evagrius will systematize. Decide whether the eight λογισμοί map onto the three temptations, or whether Evagrius's psychology reorganizes what the Gospel leaves as three."
+                "Matthew 4:1–11 has the Lord answer each temptation from Deuteronomy — the antirrhesis Evagrius will systematize. Decide whether the eight λογισμοί map onto the three temptations, or whether Evagrius's psychology reorganizes what the Gospel leaves as three.",
+                "Cassian gives the monk a verse of a Psalm for unceasing prayer; the hesychasts of Stage 15 give him the Name. What is the same in the two practices, and what changes?"
               ]
             },
             {
@@ -4172,6 +4277,12 @@
               "items": [
                 "The Praktikos is a field manual, and its first exercise is observation. Practice: watch one λογισμός for a week — noting its approach, its pretext, its hour — without fighting it and without following it. Naming precedes healing."
               ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Edition and cross-reference",
+              "text": "Cassian — Conférences VIII–XVII, SC 54 (Pichery), Latin with facing French; English in Ramsey, Ancient Christian Writers 57. He is also read in the Philokalia, vol. 1, so the Greek tradition kept him as one of its own."
             }
           ],
           "level": "cursoria"
@@ -4786,6 +4897,91 @@
               "text": "ἀπάθεια and its modern descendant; φιλαυτία before and after the age of self-care; the logoi revisited from the Greek; one dispatch per unresolved Bulgarian term."
             }
           ]
+        },
+        {
+          "id": "br-maximus-trial",
+          "kind": "unit",
+          "num": "Bridge",
+          "title": "The trial of Maximus, in Greek and in Latin",
+          "blocks": [
+            {
+              "type": "list",
+              "kind": "texts",
+              "label": "Texts",
+              "items": [
+                "The Record of the Trial (Relatio motionis), complete — Maximus before the court at Constantinople in 655.",
+                "The Dispute at Bizya (656), selections — Maximus in exile, questioned by Bishop Theodosius.",
+                "Maximus, Letter to Anastasius the monk (658) — one page.",
+                "Anastasius Bibliothecarius, his ninth-century Latin version of the Record, read in part beside the Greek."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Primary editions",
+              "text": "Allen–Neil, Maximus the Confessor and his Companions: Documents from Exile (Oxford Early Christian Texts), with English. Anastasius's Latin — Allen–Neil, CCSG 39. Κατὰ δύναμιν: Neil, Seventh-Century Popes and Martyrs (Brepols), for his Latin dossier on Pope Martin and Maximus."
+            },
+            {
+              "type": "para",
+              "kind": "intensity",
+              "label": "Greek lectio",
+              "text": "Cursoria. This is reported speech, much plainer than the Ambigua."
+            },
+            {
+              "type": "para",
+              "kind": "scripture",
+              "label": "Scripture in parallel",
+              "text": "Matthew 10:17–20 — when they deliver you up, take no thought how or what ye shall speak."
+            },
+            {
+              "type": "para",
+              "kind": "memo",
+              "label": "Ἀπὸ στήθους",
+              "text": "Maintenance of the stage's pieces."
+            },
+            {
+              "type": "list",
+              "kind": "list",
+              "label": "Focus",
+              "items": [
+                "The doctrine of the two wills (Unit 38) defended by one old monk under interrogation, and the relation of emperor to dogma that the court wants him to grant.",
+                "Rome as Maximus's ally: the Lateran council of 649 and Pope Martin, arrested before him.",
+                "Anastasius, papal librarian in the ninth century: a translator of Maximus's dossier, who also translated Greek scholia to accompany Eriugena's Latin Dionysius (Unit 57)."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "goal",
+              "label": "Goal",
+              "text": "See what Maximus's theology cost him before leaving him, and watch a first translator of his dossier at work — useful company for the Bulgarian Ambigua."
+            },
+            {
+              "type": "list",
+              "kind": "questions",
+              "label": "Questions for reflection",
+              "items": [
+                "Maximus is asked whether he alone will be saved and everyone else lost. What does his answer commit him to, and what does it decline to say?",
+                "What does a translator two centuries later, working for Rome, want this dossier to prove?"
+              ]
+            },
+            {
+              "type": "list",
+              "kind": "study",
+              "label": "Suggested textual study",
+              "items": [
+                "Take one exchange from the Record in Greek and in Anastasius's Latin. Record how he renders θέλησις, ἐνέργεια, and φύσις, then put the same lines into Bulgarian for the glossary."
+              ]
+            },
+            {
+              "type": "list",
+              "kind": "prayer",
+              "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
+              "items": [
+                "Maximus died in exile in Lazica on 13 August 662. Ask his prayers by name, and pray for someone now imprisoned for conscience."
+              ]
+            }
+          ],
+          "level": "cursoria"
         }
       ]
     },
@@ -5005,6 +5201,196 @@
       ],
       "units": [
         {
+          "id": "br-roman-school",
+          "kind": "unit",
+          "num": "Bridge",
+          "title": "The Roman school: Cicero and Vergil",
+          "blocks": [
+            {
+              "type": "list",
+              "kind": "texts",
+              "label": "Texts",
+              "items": [
+                "Cicero, Tusculan Disputations I, complete — whether death is an evil, and whether the soul survives it.",
+                "Cicero, De natura deorum II, selections — the Stoic case for providence and an ordered world.",
+                "Vergil, Aeneid VI, complete.",
+                "Vergil, Eclogue IV.",
+                "Κατὰ δύναμιν: Aeneid I, II, and IV — Troy, and the Dido for whom Augustine wept at school."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Primary editions",
+              "text": "Tusculan Disputations — LCL 141. De natura deorum — LCL 268. Vergil, Eclogues and Aeneid I–VI — LCL 63."
+            },
+            {
+              "type": "para",
+              "kind": "para",
+              "label": "Latin lectio",
+              "text": "Cursoria; Aeneid VI.679–751 stataria, and aloud."
+            },
+            {
+              "type": "para",
+              "kind": "scripture",
+              "label": "Scripture in parallel",
+              "text": "Wisdom of Solomon 3:1–9 — the souls of the righteous are in the hand of God — beside Tusculans I and Anchises' speech. Isaiah 11:1–10 beside Eclogue IV."
+            },
+            {
+              "type": "para",
+              "kind": "memo",
+              "label": "Ἀπὸ στήθους",
+              "text": "In Latin, Aeneid VI.700–702: Ter cōnātus ibī collō dare bracchia circum; ter frūstrā comprēnsa manūs effūgit imāgō, pār levibus ventīs volucrīque simillima somnō. It is the embrace of Odyssey XI.204–208, already held from Unit 1. Κατὰ δύναμιν: VI.726–727 — Spīritus intus alit, tōtamque īnfūsa per artūs mēns agitat mōlem et magnō sē corpore miscet."
+            },
+            {
+              "type": "list",
+              "kind": "list",
+              "label": "Focus",
+              "items": [
+                "Cicero as the man who gave philosophy a Latin vocabulary. In Tusculans I he sends the reader to the Phaedo and translates the Phaedrus on the self-moving soul (I.53–54).",
+                "Anchises' speech (VI.724–751): Stoic spirit and Platonic purification and rebirth in one passage. Augustine quotes it against the Platonists in the City of God (X.30 and XIV.3).",
+                "Cicero's lost Hortensius, which turned the young Augustine to philosophy (Confessions III.4), and Dido, for whom he wept (Confessions I.13).",
+                "Eclogue IV and its Christian readers, from Constantine's Oration to the Saints onward."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "goal",
+              "label": "Goal",
+              "text": "Have in the ear the two authors on whom Augustine, and every educated Latin Christian after him, was raised, and see how much Plato had already reached Rome before the Platonists of the next bridge."
+            },
+            {
+              "type": "list",
+              "kind": "questions",
+              "label": "Questions for reflection",
+              "items": [
+                "Cicero argues that death is no evil whether or not the soul survives. Does the argument need Plato at all?",
+                "Set Aeneas and Anchises beside Odysseus and Anticleia (Unit 1). What does Vergil's underworld know that Homer's does not?",
+                "Why do the souls in Anchises' speech want to return to bodies, and why does Augustine press that point against Porphyry?",
+                "Is the Christian reading of Eclogue IV an error, a use, or a discovery? Compare Justin's seeds of the Logos (Unit 16)."
+              ]
+            },
+            {
+              "type": "list",
+              "kind": "study",
+              "label": "Suggested Latin textual study",
+              "items": [
+                "Translate Aeneid VI.724–751. Mark which terms are Stoic and which Platonic, and give the Greek word behind each where you can."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "secondary",
+              "label": "Secondary reading",
+              "text": "Sabine MacCormack, The Shadows of Poetry: Vergil in the Mind of Augustine."
+            },
+            {
+              "type": "list",
+              "kind": "prayer",
+              "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
+              "items": [
+                "Aeneas asks to hold his father and cannot. Pray for your own dead by name once in this bridge, with Wisdom 3:1–9 as the reading."
+              ]
+            }
+          ],
+          "level": null
+        },
+        {
+          "id": "br-latin-platonists",
+          "kind": "unit",
+          "num": "Bridge",
+          "title": "The Latin Platonists: from Apuleius to Macrobius",
+          "blocks": [
+            {
+              "type": "list",
+              "kind": "texts",
+              "label": "Texts",
+              "items": [
+                "Calcidius, Timaeus: his Latin translation of 27d–37c, with the commentary in selection — chapters 176–177 (providence), 276–278 (the Hebrews and Origen on the beginning of Genesis), and 295–299 (Numenius on matter).",
+                "Marius Victorinus, the three Hymns on the Trinity, complete, and Ad Candidum; κατὰ δύναμιν, Adversus Arium I.49–50.",
+                "Cicero, Somnium Scipionis (De re publica VI.9–29), complete.",
+                "Macrobius, Commentary on the Dream of Scipio, selections: I.8 (the four grades of the virtues), I.12 (the soul's descent through the spheres), I.14 (God, Mind, and Soul, with Homer's golden chain).",
+                "Κατὰ δύναμιν: Apuleius, De deo Socratis, complete — the daemons as go-betweens of gods and men. Read it first if it is read at all: it is the earliest text here, and Augustine argues against it by name in City of God VIII–IX (Unit 45)."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Primary editions",
+              "text": "Calcidius — Magee, On Plato's Timaeus (DOML 41), Latin with facing English. Victorinus — SC 68–69 (Henry–Hadot), Latin with facing French. Cicero — LCL 213. Macrobius — Armisen-Marchetti's Budé, Latin with facing French; Stahl's English (Columbia). Apuleius — LCL 534 (Jones)."
+            },
+            {
+              "type": "para",
+              "kind": "para",
+              "label": "Latin lectio",
+              "text": "Cursoria; the Somnium and Victorinus's Hymns stataria. Cicero's prose first, then the commentary written on it."
+            },
+            {
+              "type": "para",
+              "kind": "scripture",
+              "label": "Scripture in parallel",
+              "text": "Genesis 1:1–2 — the verses Calcidius discusses in his chapters on matter — in the Septuagint and the Vulgate. Philippians 2:5–11, on which Victorinus also wrote a commentary."
+            },
+            {
+              "type": "para",
+              "kind": "memo",
+              "label": "Ἀπὸ στήθους",
+              "text": "In Latin, from Victorinus's second Hymn: Miserēre, Domine, miserēre, Chrīste; miserēre, Domine, quia crēdidī in tē; miserēre, Domine, quia misericordiā tuā cognōvī tē. Κατὰ δύναμιν: Somnium 14 — Immō vērō, inquit, hī vīvunt, quī ē corporum vinculīs tamquam ē carcere ēvolāvērunt; vestra vērō, quae dīcitur, vīta mors est."
+            },
+            {
+              "type": "list",
+              "kind": "list",
+              "label": "Focus",
+              "items": [
+                "Calcidius (fourth century): the Timaeus to 53c in Latin, with a commentary — for centuries the main direct access to Plato in the Latin West. His sources reach back to Numenius (Unit 28).",
+                "Victorinus (fourth century): the rhetor whose Latin versions of the Platonists Augustine read, and whose conversion Augustine tells (Confessions VIII.2, Unit 45); then, as a Christian, the first Latin to argue the homoousion in Neoplatonic terms.",
+                "Status, progressio, regressus in Victorinus's third Hymn, beside the remaining, procession, and return of Proclus (Unit 35), who wrote a century later.",
+                "Macrobius (early fifth century): Plotinus and Porphyry passed to the Middle Ages by way of Cicero. Aquinas takes the four grades of the virtues from him (Summa I–II.61.5)."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "goal",
+              "label": "Goal",
+              "text": "Know by name and by text the writers through whom Platonism reached the Latin West, before reading what Augustine and Boethius made of it. Eriugena (Unit 57) receives the Greek side of the same inheritance four centuries later."
+            },
+            {
+              "type": "list",
+              "kind": "questions",
+              "label": "Questions for reflection",
+              "items": [
+                "What does a Latin reader who has only Calcidius's Timaeus know of Plato, and what will he not suspect is missing?",
+                "Victorinus sets existence, life, and knowledge in the place of Father, Son, and Spirit. What does the scheme gain against the Arians, and what does it put at risk beside the Cappadocian grammar?",
+                "Cicero promises heaven to statesmen; Macrobius has to find room for the contemplative. Whose Scipio is the Platonist?",
+                "Calcidius cites Origen on Genesis, yet his own religion is disputed. What in the commentary would settle it?"
+              ]
+            },
+            {
+              "type": "list",
+              "kind": "study",
+              "label": "Suggested Latin textual study",
+              "items": [
+                "Set Calcidius's Latin of Timaeus 29d–30c beside the Greek already translated at Unit 9. Record how he renders ἀγαθός, φθόνος, παράδειγμα, and δημιουργός, and where the Latin decides something the Greek leaves open."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "secondary",
+              "label": "Secondary reading",
+              "text": "Stephen Gersh, Middle Platonism and Neoplatonism: The Latin Tradition — the full survey, for consultation. Pierre Courcelle, Les lettres grecques en Occident de Macrobe à Cassiodore — what Greek the Latin West still read, author by author. Gretchen Reydams-Schils, Calcidius on Plato's Timaeus — the commentary studied as a work in its own right. Pierre Hadot, Porphyre et Victorinus — the case for Porphyry behind Victorinus's Trinitarian metaphysics."
+            },
+            {
+              "type": "list",
+              "kind": "prayer",
+              "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
+              "items": [
+                "Victorinus hesitated to confess his faith in public, and then did so before all Rome. Pray his Miserēre as an evening prayer through this bridge, and say the Creed once aloud."
+              ]
+            }
+          ],
+          "level": null
+        },
+        {
           "id": "u45",
           "kind": "unit",
           "num": "Unit 45",
@@ -5157,7 +5543,8 @@
               "label": "Texts",
               "items": [
                 "Boethius, Consolation of Philosophy, complete — it is short, and the meters are the prize.",
-                "Opuscula sacra: Contra Eutychen (the persona definition) and De hebdomadibus (participation); optional beside Unit 48's method, Aquinas's commentary on the De hebdomadibus."
+                "Opuscula sacra: Contra Eutychen (the persona definition) and De hebdomadibus (participation); optional beside Unit 48's method, Aquinas's commentary on the De hebdomadibus.",
+                "Cassiodorus, Institutiones, selections: the preface to Book I, with I.27–30 — the liberal arts in the service of Scripture, the monastery at Vivarium, and the work of the scribe."
               ]
             },
             {
@@ -5187,7 +5574,8 @@
                 "Persona est naturae rationabilis individua substantia — Contra Eutychen 3 feeding back into Unit 38's ὑπόστασις/πρόσωπον settlement and forward into all scholastic usage.",
                 "Eternity as interminabilis vitae tota simul et perfecta possessio (Cons. V.6) — the definition Aquinas adopts; providence, fate, and foreknowledge in Books IV–V beside Unit 10's future contingents.",
                 "Lady Philosophia: the West's feminine wisdom-figure consoling a condemned man — a resonance Stage 17 will name.",
-                "The deliberate absence of Christ's name: philosophy's consolation at its limit."
+                "The deliberate absence of Christ's name: philosophy's consolation at its limit.",
+                "Cassiodorus, Boethius's contemporary in Theodoric's service: after the failed plan for a Christian school at Rome, a monastery whose monks copy and correct books. Boethius translates the Greek inheritance; Cassiodorus provides for its keeping."
               ]
             },
             {
@@ -5199,7 +5587,8 @@
                 "Is Boethius's eternity Plotinus's, or the Gospel's, or a third thing the definition itself created?",
                 "Does the persona-definition solve the Cappadocian settlement for Latin, or fossilize it?",
                 "What does O qui perpetua silently baptize in the Timaeus, and what does it silently omit?",
-                "Psalm 72 LXX answers the prosperity of the wicked only \"until I went into the sanctuary of God\"; Boethius answers it with Philosophia, no sanctuary, and no Christ. Say whether the Consolation reaches the Psalm's answer by another road or stops short of it."
+                "Psalm 72 LXX answers the prosperity of the wicked only \"until I went into the sanctuary of God\"; Boethius answers it with Philosophia, no sanctuary, and no Christ. Say whether the Consolation reaches the Psalm's answer by another road or stops short of it.",
+                "Cassiodorus puts the liberal arts under Scripture; Boethius consoles himself with Philosophy alone. Are these two answers to one question, or two different questions?"
               ]
             },
             {
@@ -5214,7 +5603,7 @@
               "type": "para",
               "kind": "secondary",
               "label": "Secondary reading",
-              "text": "Henry Chadwick, Boethius: The Consolations of Music, Logic, Theology, and Philosophy — the standard, and alert to the music."
+              "text": "Henry Chadwick, Boethius: The Consolations of Music, Logic, Theology, and Philosophy — the standard, and alert to the music. James J. O'Donnell, Cassiodorus — the life and the Vivarium."
             },
             {
               "type": "list",
@@ -6727,6 +7116,85 @@
           ]
         },
         {
+          "id": "br-boehme",
+          "kind": "unit",
+          "num": "Bridge",
+          "title": "Jacob Boehme: the Ungrund and the Virgin Sophia",
+          "blocks": [
+            {
+              "type": "list",
+              "kind": "texts",
+              "label": "Texts",
+              "items": [
+                "Boehme, The Way to Christ: Of True Repentance, with the soul's courtship of the Virgin Sophia, and The Supersensual Life.",
+                "Boehme, Mysterium pansophicum (the Fundamental Report, 1620), complete — very short, and the clearest place to meet the Ungrund.",
+                "Κατὰ δύναμιν: Berdyaev's two studies of Boehme in Put' (1930), on the Ungrund and freedom and on Sophia — the Russian reception at its most favourable."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Editions",
+              "text": "The Way to Christ — Erb (Classics of Western Spirituality). Mysterium pansophicum — in Weeks's Aurora (Brill, 2013), German with facing English. Read in English; the German is there for the key terms."
+            },
+            {
+              "type": "para",
+              "kind": "scripture",
+              "label": "Scripture in parallel",
+              "text": "1 Corinthians 2:6–16 — the hidden wisdom, and the Spirit who searches τὰ βάθη τοῦ θεοῦ; Wisdom of Solomon 8:2–9 — Wisdom loved and sought as a bride."
+            },
+            {
+              "type": "para",
+              "kind": "memo",
+              "label": "Ἀπὸ στήθους",
+              "text": "1 Corinthians 2:10 in Greek."
+            },
+            {
+              "type": "list",
+              "kind": "list",
+              "label": "Focus",
+              "items": [
+                "Boehme (1575–1624), Lutheran shoemaker of Görlitz: a lay visionary writing without Greek or Latin schooling, in language taken from Scripture, alchemy, and craft.",
+                "The Ungrund: an eternal nothing that craves to become something. Compare the divine Nothing of Dionysius and Eriugena (Units 34 and 57), which is excess, not lack.",
+                "The Virgin Sophia as mirror of God and bride of the soul: the nearest Western source for the figure Solovyov meets in Unit 62.",
+                "The line of transmission: Boehme to Baader and Schelling, and through them to Solovyov, Berdyaev, and Bulgakov."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "goal",
+              "label": "Goal",
+              "text": "Know at first hand the source that Unit 62 names among Solovyov's mediators, so that the charge of a gnostic pedigree in Unit 64 can be weighed from Boehme's own words."
+            },
+            {
+              "type": "list",
+              "kind": "questions",
+              "label": "Questions for reflection",
+              "items": [
+                "Does the Ungrund deepen the apophatic tradition, or replace a God beyond being with a God who comes to be?",
+                "If light needs darkness in order to be revealed, can evil still be a privation, as it is for Dionysius and Maximus?",
+                "Set Boehme's Sophia beside the dossier of Unit 60. Which of her features come from the Wisdom books, and which do not?",
+                "By the criteria of Unit 51, how should a vision like Boehme's be tested?"
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "secondary",
+              "label": "Secondary reading",
+              "text": "Andrew Weeks, Boehme: An Intellectual Biography — the historical setting. Alexandre Koyré, La philosophie de Jacob Boehme — the philosophical reconstruction."
+            },
+            {
+              "type": "list",
+              "kind": "prayer",
+              "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
+              "items": [
+                "Read Wisdom of Solomon 9, Solomon's prayer for Wisdom, once as your own prayer. Keep the ordinary rule unchanged; Boehme's prayers are read here as texts."
+              ]
+            }
+          ],
+          "level": null
+        },
+        {
           "id": "u62",
           "kind": "unit",
           "num": "Unit 62",
@@ -7171,6 +7639,10 @@
               "t": "Homer, Odyssey — LCL 104–105 (Murray)."
             },
             {
+              "id": "horace-epistles",
+              "t": "Horace, Epistles I.2 (optional) — LCL 194."
+            },
+            {
               "id": "hesiod-theogony-works-days",
               "t": "Hesiod, Theogony and Works and Days, with the Homeric Hymns — LCL 57 (Evelyn-White)."
             },
@@ -7370,6 +7842,29 @@
             {
               "id": "nock-festugiere-corpus-hermeticum",
               "t": "Nock–Festugière, Corpus Hermeticum, 4 vols (Budé); Copenhaver, Hermetica (Cambridge)."
+            },
+            {
+              "id": "numenius-fragments",
+              "t": "Numenius, fragments — des Places, Numénius: Fragments (Budé), Greek with facing French."
+            },
+            {
+              "id": "seneca-letters-58-65",
+              "t": "Seneca, Letters 58 and 65 (optional) — LCL 75."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "kind": "library",
+          "label": "Bridge: Stages 9–10",
+          "items": [
+            {
+              "id": "iamblichus-de-mysteriis",
+              "t": "Iamblichus, De mysteriis — Clarke–Dillon–Hershbell (SBL, Writings from the Greco-Roman World 4), Greek with facing English."
+            },
+            {
+              "id": "iamblichus-de-anima",
+              "t": "Iamblichus, De anima (optional) — Finamore–Dillon (Brill)."
             }
           ]
         },
@@ -7430,6 +7925,10 @@
               "t": "Evagrius, On Prayer — Chapitres sur la prière, SC 589 (Géhin)."
             },
             {
+              "id": "cassian-conferences",
+              "t": "John Cassian, Conferences IX–X — SC 54 (Pichery); Ramsey, Ancient Christian Writers 57."
+            },
+            {
               "id": "cyril-unity-christ",
               "t": "Cyril of Alexandria, On the Unity of Christ — Deux dialogues christologiques, SC 97."
             },
@@ -7481,6 +7980,21 @@
         {
           "type": "list",
           "kind": "library",
+          "label": "Bridge: Stages 12–13",
+          "items": [
+            {
+              "id": "maximus-documents-exile",
+              "t": "Maximus, documents of the trial and exile — Allen–Neil, Maximus the Confessor and his Companions (Oxford Early Christian Texts)."
+            },
+            {
+              "id": "anastasius-bibliothecarius",
+              "t": "Anastasius Bibliothecarius, Latin version of the same — Allen–Neil, CCSG 39; Neil, Seventh-Century Popes and Martyrs (optional)."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "kind": "library",
           "label": "Stage 13",
           "items": [
             {
@@ -7508,6 +8022,45 @@
         {
           "type": "list",
           "kind": "library",
+          "label": "Bridge: Stages 13–14",
+          "items": [
+            {
+              "id": "cicero-tusculans",
+              "t": "Cicero, Tusculan Disputations — LCL 141."
+            },
+            {
+              "id": "cicero-natura-deorum",
+              "t": "Cicero, De natura deorum — LCL 268."
+            },
+            {
+              "id": "vergil-eclogues-aeneid",
+              "t": "Vergil, Eclogues and Aeneid I–VI — LCL 63."
+            },
+            {
+              "id": "calcidius-timaeus",
+              "t": "Calcidius, On Plato's Timaeus — Magee, DOML 41, Latin with facing English."
+            },
+            {
+              "id": "victorinus-trinity",
+              "t": "Marius Victorinus, Traités théologiques sur la Trinité, with the Hymns — SC 68–69 (Henry–Hadot); critical text CSEL 83.1; English in Clark, Fathers of the Church 69."
+            },
+            {
+              "id": "cicero-somnium-scipionis",
+              "t": "Cicero, Somnium Scipionis (De re publica VI) — LCL 213 (Keyes)."
+            },
+            {
+              "id": "macrobius-somnium-scipionis",
+              "t": "Macrobius, Commentary on the Dream of Scipio — Armisen-Marchetti (Budé, 2 vols), Latin with facing French; Stahl's English (Columbia)."
+            },
+            {
+              "id": "apuleius-de-deo-socratis",
+              "t": "Apuleius, De deo Socratis (optional) — LCL 534 (Jones)."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "kind": "library",
           "label": "Stage 14",
           "items": [
             {
@@ -7525,6 +8078,10 @@
             {
               "id": "boethius-consolation-philosophy-opuscula",
               "t": "Boethius, Consolation of Philosophy and the opuscula sacra — LCL 74 (Stewart–Rand–Tester: tractates and Consolation in one volume)."
+            },
+            {
+              "id": "cassiodorus-institutiones",
+              "t": "Cassiodorus, Institutiones — Mynors (Oxford) for the Latin; Halporn–Vessey, Translated Texts for Historians 42."
             },
             {
               "id": "aquinas-commentary-metaphysics",
@@ -7711,6 +8268,18 @@
             {
               "id": "cusa",
               "t": "Cusa — Heidelberg Opera omnia, Bond (CWS), Hopkins online."
+            },
+            {
+              "id": "boehme-way-to-christ",
+              "t": "Boehme, The Way to Christ — Erb (Classics of Western Spirituality)."
+            },
+            {
+              "id": "boehme-mysterium-pansophicum",
+              "t": "Boehme, Mysterium pansophicum — in Weeks, Aurora (Brill, 2013), German with facing English."
+            },
+            {
+              "id": "berdyaev-boehme-studies",
+              "t": "Berdyaev, two studies of Boehme, Put' (1930) (optional)."
             },
             {
               "id": "solovyov-lectures-divine-humanity",
@@ -7934,6 +8503,10 @@
             {
               "id": "sec-s5-yates",
               "t": "Yates, Giordano Bruno and the Hermetic Tradition."
+            },
+            {
+              "id": "sec-s5-shaw",
+              "t": "Shaw, Theurgy and the Soul (bridge, Stages 9–10)."
             }
           ]
         },
@@ -8017,6 +8590,30 @@
             {
               "id": "sec-s10-chadwick",
               "t": "Chadwick, Boethius: The Consolations of Music, Logic, Theology, and Philosophy."
+            },
+            {
+              "id": "sec-s10-o-donnell",
+              "t": "O'Donnell, Cassiodorus."
+            },
+            {
+              "id": "sec-s10-maccormack",
+              "t": "MacCormack, The Shadows of Poetry: Vergil in the Mind of Augustine (bridge, Stages 13–14)."
+            },
+            {
+              "id": "sec-s10-gersh",
+              "t": "Gersh, Middle Platonism and Neoplatonism: The Latin Tradition (bridge, Stages 13–14)."
+            },
+            {
+              "id": "sec-s10-courcelle",
+              "t": "Courcelle, Les lettres grecques en Occident de Macrobe à Cassiodore (bridge, Stages 13–14)."
+            },
+            {
+              "id": "sec-s10-reydams-schils",
+              "t": "Reydams-Schils, Calcidius on Plato's Timaeus (bridge, Stages 13–14)."
+            },
+            {
+              "id": "sec-s10-hadot",
+              "t": "Hadot, Porphyre et Victorinus (bridge, Stages 13–14)."
             },
             {
               "id": "sec-s10-torrell",
@@ -8112,6 +8709,14 @@
             },
             { "id": "sec-s13-nichols", "t": "Nichols, Wisdom from Above." },
             { "id": "sec-s13-kornblatt", "t": "Kornblatt, Divine Sophia." },
+            {
+              "id": "sec-s13-weeks",
+              "t": "Weeks, Boehme: An Intellectual Biography (bridge before Unit 62)."
+            },
+            {
+              "id": "sec-s13-koyre",
+              "t": "Koyré, La philosophie de Jacob Boehme (bridge before Unit 62)."
+            },
             {
               "id": "sec-s13-lossky",
               "t": "Lossky, Théologie négative et connaissance de Dieu chez Maître Eckhart (at the Unit 61 satellite)."
