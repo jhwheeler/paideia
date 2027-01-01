@@ -1,8 +1,135 @@
 {
   "title": "Paideia",
   "subtitle": "Seeds of the Logos",
-  "version": "January 2027 · v8.2",
+  "version": "January 2027 · v9.0",
   "front": [
+    {
+      "id": "doc-pairs",
+      "title": "Start here: the Latin–Greek pairs",
+      "blocks": [
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "",
+          "text": "Latin is the language this plan is now lived in: read, spoken, and written every day. Greek is the spring behind it. So each great subject is entered by its Latin door. Read the Latin author first, whole or nearly so, in Latin; then read the Greek he had in front of him, mostly in translation, with one short passage each week in Greek."
+        },
+        {
+          "type": "subhead",
+          "text": "The week"
+        },
+        {
+          "type": "list",
+          "kind": "list",
+          "label": "",
+          "items": [
+            "Latin: the easier half of the study hour stays as it is. The harder half belongs to the current pair.",
+            "Greek: one passage of five to fifteen lines from the paired text, read slowly and aloud.",
+            "Notes: a few sentences in Latin on one thing worth keeping, in the manner of Gellius.",
+            "A story: one story from the pair, told aloud in Latin at home."
+          ]
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "",
+          "text": "One pair at a time, about a month each, and longer without guilt. The Greek lectio notes in the units are a ceiling for later, not a debt owed now. When spoken Latin no longer needs the best hour of the day, the Greek share grows."
+        },
+        {
+          "type": "subhead",
+          "text": "The pairs"
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "1. Beginnings",
+          "text": "Ovid, Metamorphoses I.1–415, then Hesiod, Theogony 1–210 and 453–506, and Works and Days 42–201 (Unit 1). A story to tell: Deucalion and Pyrrha after the flood (Met. I.313–415)."
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "2. The first philosophers",
+          "text": "Cicero, De natura deorum I.25–43, then the Presocratics (Unit 2). The speaker is an Epicurean who mocks everyone he lists, and he leaves out Heraclitus; read him for the map, not the verdicts. A story to tell: Thales and the olive presses (De divinatione I.111)."
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "3. Death and the soul",
+          "text": "Cicero, Tusculan Disputations I, then the Phaedo (Unit 4). Cicero recommends Plato's book on the soul (I.24), translates the self-moving soul of the Phaedrus (I.53–54), and quotes the Phaedo on philosophy as practice for death (I.74). A story to tell: the swans that sing (I.73)."
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "4. The underworld",
+          "text": "Vergil, Aeneid VI, then Odyssey XI (Unit 1). A story to tell: Cerberus and the honey cake (Aen. VI.417–425)."
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "5. Speech",
+          "text": "Cicero, De oratore I, then the Gorgias (Unit 4a), which Crassus says he read at Athens (I.47). A story to tell: Demosthenes and the pebbles (I.260–261)."
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "6. Justice",
+          "text": "Cicero, De officiis I and III.35–39, then Republic I–II (Unit 5) and the Ethics (Unit 12). A story to tell: the ring of Gyges (III.38)."
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "7. The heavens",
+          "text": "Cicero, the Dream of Scipio, then the myth of Er (Unit 7). A story to tell: how small the earth looked from among the stars (Rep. VI.16)."
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "8. Pleasure",
+          "text": "Cicero, De finibus I–II, and Lucretius III, then Epicurus to Menoeceus (Unit 12b). A story to tell: the sword of Damocles (Tusculans V.61–62)."
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "9. What is up to us",
+          "text": "Seneca, Letters 41, 58, and 65, with Gellius I.2, then Epictetus and Marcus (Unit 12c). A story to tell: the philosopher who turned pale in the storm (Gellius XIX.1)."
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "10. Love",
+          "text": "Apuleius, Cupid and Psyche (Metamorphoses IV.28–VI.24), then the Phaedrus (Unit 4a) and Diotima (Unit 4). A story to tell: the ants who sorted the seeds (VI.10)."
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "11. The making of the world",
+          "text": "Calcidius's Timaeus, 27d–37c, then Plato's (Unit 9). A story to tell: Phaethon and his father's chariot (Ovid, Met. II.1–328), which Plato mentions in this dialogue (22c)."
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "12. The ascent",
+          "text": "Augustine, Confessions VII, then Plotinus on beauty, Ennead I.6 (Unit 29). A story to tell: the stolen pears (Confessions II.4)."
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "13. Prayer",
+          "text": "Cassian, Conferences IX–X, then Evagrius on prayer (Unit 37). A story to tell: the apostle John and the partridge (Conferences XXIV.21)."
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "14. The summit",
+          "text": "Eriugena's Latin Ambigua, then Maximus (Unit 43)."
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "",
+          "text": "A unit whose Latin and Greek halves are both read counts as a core completion."
+        }
+      ]
+    },
     {
       "id": "doc0",
       "title": "High-level aim",
@@ -11,13 +138,25 @@
           "type": "para",
           "kind": "para",
           "label": "",
-          "text": "A multi-year reading arc with several interlocking goals, each of which shapes the plan's structure:"
+          "text": "A philosophical education in the old sense: poets, philosophers, and Fathers read in order, in their own languages, by someone who means to be formed by them and to hand them on. The old schools went from logic and ethics, through mathematics and nature, to the Timaeus and the Parmenides; the Church kept that course and gave it another end. Several goals run through it:"
         },
         {
           "type": "para",
           "kind": "para",
           "label": "",
-          "text": "Greek. To steadily increase Greek reading competence toward eventual translation work, especially in Maximus' Ambigua, with the Greek Scriptures — Septuagint and New Testament alike — running in parallel to all stages as an ongoing, high-intensity practice, and with composition and memorization strands training active command of the language alongside passive reading."
+          "text": "The philosophical life. To read the books that the authors of these books had read, Greek and Latin alike, and to live by what proves true in them."
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "",
+          "text": "Latin and Greek together. To make Latin the working language of the whole plan, for reading, notes, and conversation at home, and to let each Latin author lead to the Greek behind him. See the Latin–Greek pairs."
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "",
+          "text": "Greek. To steadily increase Greek reading competence, with the Greek Scriptures — Septuagint and New Testament alike — running in parallel to all stages as an ongoing, high-intensity practice, and with composition and memorization strands training active command of the language alongside passive reading."
         },
         {
           "type": "para",
@@ -53,7 +192,7 @@
           "type": "para",
           "kind": "para",
           "label": "",
-          "text": "Bulgarian translation. To prepare direct Greek-to-Bulgarian translations of patristic, spiritual, and mystical texts, above all the Ambigua of Maximus the Confessor, while first establishing a verified bibliography of existing Bulgarian and Slavonic versions and avoiding unnecessary Russian mediation where the Greek is available."
+          "text": "Bulgarian translation. One possible summit, not the purpose of the climb: direct Greek-to-Bulgarian translations of patristic, spiritual, and mystical texts, above all the Ambigua of Maximus the Confessor, while first establishing a verified bibliography of existing Bulgarian and Slavonic versions and avoiding unnecessary Russian mediation where the Greek is available."
         }
       ]
     },
@@ -97,7 +236,13 @@
           "type": "para",
           "kind": "para",
           "label": "Unit",
-          "text": "The plan's repeatable rite — texts, lectio, memorization, focus, questions, study, prayer; the numbering 1–64 is permanent."
+          "text": "The plan's repeatable rite — texts, lectio, memorization, focus, questions, study, prayer; the numbering 1–64 is permanent, and units added since carry a letter (Unit 4a)."
+        },
+        {
+          "type": "para",
+          "kind": "para",
+          "label": "Main path",
+          "text": "The units marked Main path are an education by themselves, and the least one should read before calling the plan done. Everything else is there to be drawn on when a question leads to it. The button at the top of the page shows the main path alone."
         },
         {
           "type": "para",
@@ -332,7 +477,7 @@
     {
       "id": "st1",
       "num": "Stage 1",
-      "title": "Epic: Homer and Hesiod",
+      "title": "The poets: Homer, Hesiod, and the tragedians",
       "part": {
         "name": "Part I — The Seed: the Greek Inheritance",
         "desc": "Justin's σπέρμα τοῦ λόγου taken as curriculum: the poetic cosmos, the Presocratic problem-field, and the Platonic and Aristotelian vocabulary in which the Fathers will think. Four stages, read first and returned to whenever a later author makes them newly visible."
@@ -370,6 +515,7 @@
           "kind": "unit",
           "num": "Unit 1",
           "title": "Homer and Hesiod: the inherited Greek cosmos",
+          "path": true,
           "blocks": [
             {
               "type": "list",
@@ -391,7 +537,8 @@
               "items": [
                 "Hesiod, Theogony, complete.",
                 "Hesiod, Works and Days, complete.",
-                "Κατὰ δύναμιν: Homeric Hymn to Demeter and Homeric Hymn to Apollo."
+                "Κατὰ δύναμιν: Homeric Hymn to Demeter and Homeric Hymn to Apollo.",
+                "Κατὰ δύναμιν: Ovid, Metamorphoses I.1–415 — the creation, the four ages, and the flood, told by a Roman who had read Hesiod."
               ]
             },
             {
@@ -464,6 +611,105 @@
                 "Achilles and Priam weep together over their dead (Iliad XXIV). Hold this scene beside the memorial service's \"with the saints give rest\": what does pagan grief know, and what does it not know? Practice: pray for someone you have regarded as an enemy.",
                 "Odysseus is received by strangers who do not know him; Abraham receives three strangers at Mamre (Genesis 18). Practice: receive one guest this unit as if Christ were at the door."
               ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Latin partner",
+              "text": "Ovid, Metamorphoses I, before Hesiod; Aeneid VI, before Odyssey XI. See the Latin–Greek pairs at the front of the plan."
+            }
+          ],
+          "level": "cursoria"
+        },
+        {
+          "id": "u1a",
+          "kind": "unit",
+          "num": "Unit 1a",
+          "title": "The tragedians: guilt, law, and the god who comes",
+          "blocks": [
+            {
+              "type": "list",
+              "kind": "texts",
+              "label": "Texts",
+              "items": [
+                "Aeschylus, Agamemnon and Eumenides.",
+                "Sophocles, Antigone.",
+                "Euripides, Bacchae.",
+                "Κατὰ δύναμιν: Sophocles, Oedipus the King and Oedipus at Colonus."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Primary editions",
+              "text": "Aeschylus, Oresteia — LCL 146 (Sommerstein). Sophocles — LCL 20–21 (Lloyd-Jones). Euripides, Bacchae — LCL 495 (Kovacs)."
+            },
+            {
+              "type": "para",
+              "kind": "intensity",
+              "label": "Greek lectio",
+              "text": "Cursoria; choral passages in translation, with the Greek of the lines to be memorized."
+            },
+            {
+              "type": "para",
+              "kind": "scripture",
+              "label": "Scripture in parallel",
+              "text": "Genesis 22 beside the sacrifice of Iphigenia in the Agamemnon: one father's hand is stayed and the other's is not. Acts 5:29 beside Antigone."
+            },
+            {
+              "type": "para",
+              "kind": "memo",
+              "label": "Ἀπὸ στήθους",
+              "text": "Agamemnon 176–178: τὸν φρονεῖν βροτοὺς ὁδώσαντα, τὸν πάθει μάθος θέντα κυρίως ἔχειν."
+            },
+            {
+              "type": "list",
+              "kind": "list",
+              "label": "Focus",
+              "items": [
+                "Guilt that passes from father to son, and the court that ends it: the Oresteia from blood-price to law.",
+                "Antigone and Creon: the unwritten law of the gods against the decree of the city.",
+                "Dionysus in the Bacchae: a god present in human form, and the cost of refusing him.",
+                "The poets Plato argues with in the Republic, and the plays Aristotle explains in the Poetics (Unit 12a)."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "goal",
+              "label": "Goal",
+              "text": "Know the tragic stage at first hand before Plato banishes it, and see what the Greeks could say about suffering and justice without philosophy."
+            },
+            {
+              "type": "list",
+              "kind": "questions",
+              "label": "Questions for reflection",
+              "items": [
+                "Does suffering teach anyone in the Agamemnon, or does the chorus only hope that it does?",
+                "Is Antigone right, or only braver than Creon?",
+                "The Bacchae was later mined for a Christian passion play. What in it invites that use, and what resists it?"
+              ]
+            },
+            {
+              "type": "list",
+              "kind": "study",
+              "label": "Suggested Greek textual study",
+              "items": [
+                "Translate Antigone 450–470, Antigone's answer to Creon; gloss ἄγραπτα, ἀσφαλῆ, and νόμιμα."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "secondary",
+              "label": "Secondary reading",
+              "text": "Jean-Pierre Vernant and Pierre Vidal-Naquet, Mythe et tragédie en Grèce ancienne."
+            },
+            {
+              "type": "list",
+              "kind": "prayer",
+              "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
+              "items": [
+                "Tragedy gives the dead and the guilty a voice without giving them a remedy. Read Psalm 129 LXX, Ἐκ βαθέων, once after each play."
+              ]
             }
           ],
           "level": "cursoria"
@@ -532,6 +778,7 @@
           "kind": "unit",
           "num": "Unit 2",
           "title": "The Presocratic problem-field",
+          "path": true,
           "blocks": [
             {
               "type": "para",
@@ -647,6 +894,12 @@
                 "Heraclitus hears a λόγος that is common to all yet unheeded; John will open his Gospel with the Λόγος made flesh. Read Heraclitus B1 and B50 once with John 1:1–5 open beside them, and note what the Evangelist claims that Heraclitus could not.",
                 "Practice: sit once by moving water, without a book, and consider what abides."
               ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Latin partner",
+              "text": "Cicero, De natura deorum I.25–43, read first. See the Latin–Greek pairs at the front of the plan."
             }
           ],
           "level": "stataria"
@@ -692,7 +945,7 @@
           "type": "para",
           "kind": "para",
           "label": "",
-          "text": "Seven units from the trial of Socrates to the making of the cosmos: piety and conscience, soul and recollection, justice and the city, the Good beyond being, the One, the Demiurge."
+          "text": "Ten units from the trial of Socrates to the making of the cosmos: piety and conscience, soul and recollection, speech and love, justice and the city, the Good beyond being, the One, the Demiurge."
         },
         {
           "type": "list",
@@ -729,6 +982,7 @@
           "kind": "unit",
           "num": "Unit 3",
           "title": "Socrates: piety, conscience, law (Plato)",
+          "path": true,
           "blocks": [
             {
               "type": "list",
@@ -805,6 +1059,7 @@
           "kind": "unit",
           "num": "Unit 4",
           "title": "Virtue, recollection, death, soul (Plato)",
+          "path": true,
           "blocks": [
             {
               "type": "list",
@@ -885,9 +1140,113 @@
               "items": [
                 "Place Plato's μελέτη θανάτου beside the Orthodox μνήμη θανάτου without assuming in advance that either can be reduced to contempt for the body. Commemorate your departed by name during this unit's reading and note how resurrection alters the comparison."
               ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Latin partner",
+              "text": "Cicero, Tusculan Disputations I, before the Phaedo. See the Latin–Greek pairs at the front of the plan."
             }
           ],
           "level": "stataria"
+        },
+        {
+          "id": "u4a",
+          "kind": "unit",
+          "num": "Unit 4a",
+          "title": "Gorgias and Phaedrus: speech, power, and love (Plato)",
+          "path": true,
+          "blocks": [
+            {
+              "type": "list",
+              "kind": "texts",
+              "label": "Texts",
+              "items": [
+                "Gorgias, complete.",
+                "Phaedrus, complete."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Primary editions",
+              "text": "Gorgias — in the older LCL 166 (Lamb). Phaedrus — LCL 166 in the new edition of 2022 (Emlyn-Jones and Preddy), or the older LCL 36 (Fowler)."
+            },
+            {
+              "type": "para",
+              "kind": "intensity",
+              "label": "Greek lectio",
+              "text": "Cursoria; the Socratic exchange with Polus and the palinode of the Phaedrus stataria."
+            },
+            {
+              "type": "para",
+              "kind": "scripture",
+              "label": "Scripture in parallel",
+              "text": "1 Corinthians 1:17–2:5 — not in persuasive words of wisdom — beside the Gorgias. Song of Songs 8:6–7 beside the palinode."
+            },
+            {
+              "type": "para",
+              "kind": "memo",
+              "label": "Ἀπὸ στήθους",
+              "text": "Phaedrus 279b–c, the opening of Socrates' prayer: Ὦ φίλε Πάν τε καὶ ἄλλοι ὅσοι τῇδε θεοί, δοίητέ μοι καλῷ γενέσθαι τἄνδοθεν. Κατὰ δύναμιν: Gorgias 469c — ἑλοίμην ἂν μᾶλλον ἀδικεῖσθαι ἢ ἀδικεῖν."
+            },
+            {
+              "type": "list",
+              "kind": "list",
+              "label": "Focus",
+              "items": [
+                "Is rhetoric an art or a knack? The question on which the ancient quarrel of philosophers and orators turns.",
+                "Callicles, who says openly what others think: that justice is a device of the weak.",
+                "The winged soul, the charioteer, and the self-moving soul, which Cicero translated.",
+                "The Phaedrus on writing: what a book cannot do."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "goal",
+              "label": "Goal",
+              "text": "Hear Plato on the two powers a teacher uses, speech and love, and learn to tell persuasion from instruction."
+            },
+            {
+              "type": "list",
+              "kind": "questions",
+              "label": "Questions for reflection",
+              "items": [
+                "Does Socrates refute Callicles, or only outlast him?",
+                "What makes the second rhetoric, in the Phaedrus, an art when the first was not?",
+                "If writing cannot teach, what is this plan doing?"
+              ]
+            },
+            {
+              "type": "list",
+              "kind": "study",
+              "label": "Suggested Greek textual study",
+              "items": [
+                "Translate Phaedrus 245c–246a on the self-moving soul, and compare Cicero's version at Tusculans I.53–54."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "secondary",
+              "label": "Secondary reading",
+              "text": "E. R. Dodds, Plato: Gorgias — text and commentary; consult it for the exchange with Callicles."
+            },
+            {
+              "type": "list",
+              "kind": "prayer",
+              "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
+              "items": [
+                "Socrates prays to become beautiful within. Use the prayer's one request, in your own words, as an examination at the end of a day of much talking."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Latin partner",
+              "text": "Cicero, De oratore I, before the Gorgias; Apuleius's Cupid and Psyche, before the Phaedrus. See the Latin–Greek pairs at the front of the plan."
+            }
+          ],
+          "level": "cursoria"
         },
         {
           "id": "u5",
@@ -957,6 +1316,12 @@
               "items": [
                 "Glaucon's challenge: would you be just if no one could ever see? \"Your Father who sees in secret will reward you\" (Mt 6:4). Practice: one deliberate act of righteousness this unit, hidden from everyone, seen by God alone."
               ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Latin partner",
+              "text": "Cicero, De officiis III.35–39, which retells the ring of Gyges. See the Latin–Greek pairs at the front of the plan."
             }
           ],
           "level": "cursoria"
@@ -1041,12 +1406,14 @@
           "kind": "unit",
           "num": "Unit 7",
           "title": "Good, Sun, Line, and Cave (Plato)",
+          "path": true,
           "blocks": [
             {
               "type": "list",
               "kind": "texts",
               "label": "Texts",
-              "items": ["Republic VI–VII; Book V optional or adjacent"]
+              "items": ["Republic VI–VII; Book V optional or adjacent",
+                        "Κατὰ δύναμιν: Republic X.614b–621d, the myth of Er — the original of Cicero's Dream of Scipio."]
             },
             {
               "type": "para",
@@ -1106,6 +1473,102 @@
               "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
               "items": [
                 "περιαγωγή, the turning of the whole soul, is Plato's word; μετάνοια is the Church's. Read the Cave once, straight through, as a description of repentance — and note where the analogy breaks: who, in the Gospel, comes down into the cave?"
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Latin partner",
+              "text": "Cicero, the Dream of Scipio, before the myth of Er. See the Latin–Greek pairs at the front of the plan."
+            }
+          ],
+          "level": "cursoria"
+        },
+        {
+          "id": "u7a",
+          "kind": "unit",
+          "num": "Unit 7a",
+          "title": "Euclid: geometry before the Timaeus",
+          "blocks": [
+            {
+              "type": "list",
+              "kind": "texts",
+              "label": "Texts",
+              "items": [
+                "Euclid, Elements I, definitions to proposition 47, worked with ruler and compass.",
+                "Κατὰ δύναμιν: Elements XIII.13–18, the five regular solids, before the Timaeus.",
+                "Κατὰ δύναμιν: Aristotle, Posterior Analytics I.1–3 — what a demonstration is."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Primary editions",
+              "text": "Heath's translation with notes (Dover); Heiberg's Greek text is freely available with facing English (Fitzpatrick). Posterior Analytics — LCL 391."
+            },
+            {
+              "type": "para",
+              "kind": "intensity",
+              "label": "Greek lectio",
+              "text": "Cursoria. The Greek is formulaic, and a few pages teach all of it."
+            },
+            {
+              "type": "para",
+              "kind": "scripture",
+              "label": "Scripture in parallel",
+              "text": "Wisdom of Solomon 11:20 — thou hast ordered all things by measure, number, and weight."
+            },
+            {
+              "type": "para",
+              "kind": "memo",
+              "label": "Ἀπὸ στήθους",
+              "text": "One proof carried in the hand: I.1, drawn and demonstrated without the book. In Greek, a common notion: τὸ ὅλον τοῦ μέρους μεῖζόν ἐστιν."
+            },
+            {
+              "type": "list",
+              "kind": "list",
+              "label": "Focus",
+              "items": [
+                "What a definition, a postulate, and a common notion each do, and what follows if one is withdrawn.",
+                "The Divided Line in practice: reasoning from hypotheses, with drawn figures, about what is not drawn.",
+                "Proposition 47 as the end toward which the book is built."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "goal",
+              "label": "Goal",
+              "text": "Do some mathematics before reading what Plato says about it. The old schools put these sciences between the early lessons and philosophy proper."
+            },
+            {
+              "type": "list",
+              "kind": "questions",
+              "label": "Questions for reflection",
+              "items": [
+                "When you prove I.1, what is the proof about: this triangle, any triangle, or the Triangle?",
+                "Why does Plato rank this kind of knowledge below dialectic (Unit 7)?"
+              ]
+            },
+            {
+              "type": "list",
+              "kind": "study",
+              "label": "Suggested Greek textual study",
+              "items": [
+                "Translate the definitions and postulates of Book I, and write out I.1 in Greek from memory."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "secondary",
+              "label": "Secondary reading",
+              "text": "Proclus, A Commentary on the First Book of Euclid's Elements (Morrow), the two prologues — a Platonist on what geometry does for the soul."
+            },
+            {
+              "type": "list",
+              "kind": "prayer",
+              "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
+              "items": [
+                "Work one proposition slowly, in silence, and notice the moment when it becomes clear. Give thanks for a mind that can be shown something."
               ]
             }
           ],
@@ -1191,10 +1654,101 @@
           "level": "cursoria"
         },
         {
+          "id": "u8a",
+          "kind": "unit",
+          "num": "Unit 8a",
+          "title": "The Sophist: being, not-being, and false speech (Plato)",
+          "blocks": [
+            {
+              "type": "list",
+              "kind": "texts",
+              "label": "Texts",
+              "items": [
+                "Sophist, complete; if time is short, 236d–264b.",
+                "Κατὰ δύναμιν: Theaetetus 142a–187a, knowledge as perception, with the digression at 172c–177c."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Primary editions",
+              "text": "Sophist and Theaetetus — LCL 123 (Fowler)."
+            },
+            {
+              "type": "para",
+              "kind": "intensity",
+              "label": "Greek lectio",
+              "text": "Cursoria; 254b–259b stataria."
+            },
+            {
+              "type": "para",
+              "kind": "scripture",
+              "label": "Scripture in parallel",
+              "text": "John 8:31–47 — the truth that frees, and the father of lies."
+            },
+            {
+              "type": "para",
+              "kind": "memo",
+              "label": "Ἀπὸ στήθους",
+              "text": "Sophist 263e — ὁ μὲν ἐντὸς τῆς ψυχῆς πρὸς αὑτὴν διάλογος ἄνευ φωνῆς γιγνόμενος: thought as the soul's silent conversation with itself."
+            },
+            {
+              "type": "list",
+              "kind": "list",
+              "label": "Focus",
+              "items": [
+                "How can anyone say what is not? Parmenides' prohibition (Unit 2) answered by the Stranger from his own city.",
+                "The five greatest kinds: being, motion, rest, sameness, otherness. Plotinus takes them over (Ennead VI.2).",
+                "Not-being as otherness, which makes false speech, images, and sophists possible."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "goal",
+              "label": "Goal",
+              "text": "Follow Plato's own answer to Parmenides, and gain the vocabulary of sameness and otherness that later talk of God and the Trinity uses."
+            },
+            {
+              "type": "list",
+              "kind": "questions",
+              "label": "Questions for reflection",
+              "items": [
+                "Is the Stranger a parricide, as he fears, or Parmenides' best heir?",
+                "Does otherness explain evil, or only error?",
+                "Is a sophist someone who deceives, or someone who no longer knows the difference?"
+              ]
+            },
+            {
+              "type": "list",
+              "kind": "study",
+              "label": "Suggested Greek textual study",
+              "items": [
+                "Translate Sophist 258b–259b, the conclusion on not-being; list every use of ἕτερον and ταὐτόν."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "secondary",
+              "label": "Secondary reading",
+              "text": "F. M. Cornford, Plato's Theory of Knowledge — translation and running commentary on the Theaetetus and the Sophist."
+            },
+            {
+              "type": "list",
+              "kind": "prayer",
+              "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
+              "items": [
+                "If thought is a conversation within, listen to yours for an hour without answering it. Note who is being addressed."
+              ]
+            }
+          ],
+          "level": "cursoria"
+        },
+        {
           "id": "u9",
           "kind": "unit",
           "num": "Unit 9",
           "title": "The Timaeus: the Demiurge and the making of the cosmos (Plato)",
+          "path": true,
           "blocks": [
             {
               "type": "list",
@@ -1266,6 +1820,12 @@
               "items": [
                 "The Demiurge makes because he is good and grudges nothing. Read Genesis 1 once this unit hearing καλὰ λίαν as the answer the pagan cosmos was reaching for, and give thanks before one made thing — not for its usefulness but for its being made at all, which is the Timaeus' own wonder brought to its knees."
               ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Latin partner",
+              "text": "Calcidius's Latin Timaeus, 27d–37c. See the Latin–Greek pairs at the front of the plan."
             }
           ],
           "level": "cursoria"
@@ -1306,13 +1866,13 @@
     {
       "id": "st1d",
       "num": "Stage 4",
-      "title": "Aristotle",
+      "title": "Aristotle and the Hellenistic schools",
       "intro": [
         {
           "type": "para",
           "kind": "para",
           "label": "",
-          "text": "Categories and language, soul and nature, ethics and first philosophy: the analytic vocabulary — οὐσία, ἐνέργεια, δύναμις, τέλος — in which the Fathers will think. The stage closes with the synthesis of the whole of Part I."
+          "text": "Categories and language, soul and nature, ethics and first philosophy: the analytic vocabulary — οὐσία, ἐνέργεια, δύναμις, τέλος — in which the Fathers will think. Then the two schools that came after him, the Garden and the Porch. The stage closes with the synthesis of the whole of Part I, and with two crossings out of it: to Rome, and to Alexandria."
         },
         {
           "type": "list",
@@ -1334,6 +1894,7 @@
           "kind": "unit",
           "num": "Unit 10",
           "title": "Aristotle I: categories and language",
+          "path": true,
           "blocks": [
             {
               "type": "list",
@@ -1492,6 +2053,7 @@
           "kind": "unit",
           "num": "Unit 12",
           "title": "Aristotle III: ethics and metaphysics mini-module",
+          "path": true,
           "blocks": [
             {
               "type": "list",
@@ -1585,6 +2147,293 @@
           "level": "cursoria"
         },
         {
+          "id": "u12a",
+          "kind": "unit",
+          "num": "Unit 12a",
+          "title": "Aristotle IV: the city, persuasion, and tragedy",
+          "blocks": [
+            {
+              "type": "list",
+              "kind": "texts",
+              "label": "Texts",
+              "items": [
+                "Poetics, complete — short.",
+                "Politics I.1–2, III.6–9, and VII–VIII on the best city and its education.",
+                "Rhetoric I.1–3 and II.1–11, on the three means of persuasion and the emotions."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Primary editions",
+              "text": "Poetics — LCL 199 (Halliwell). Politics — LCL 264 (Rackham). Rhetoric — LCL 193."
+            },
+            {
+              "type": "para",
+              "kind": "intensity",
+              "label": "Greek lectio",
+              "text": "Cursoria, with Greek for the definitions."
+            },
+            {
+              "type": "para",
+              "kind": "scripture",
+              "label": "Scripture in parallel",
+              "text": "Jeremiah 36:4–7 LXX (29 in the Hebrew) — seek the peace of the city — and Hebrews 13:14, no abiding city."
+            },
+            {
+              "type": "para",
+              "kind": "memo",
+              "label": "Ἀπὸ στήθους",
+              "text": "Politics I.2, 1253a — ὁ ἄνθρωπος φύσει πολιτικὸν ζῷον."
+            },
+            {
+              "type": "list",
+              "kind": "list",
+              "label": "Focus",
+              "items": [
+                "The Poetics as Aristotle's reply to Republic III and X: what imitation teaches, and what tragedy does with pity and fear.",
+                "The city as the place where a human life can be complete, and education as its chief business.",
+                "The Rhetoric on anger, pity, and shame: the first careful account of the passions in Greek, and a source for the ascetics of Unit 37 by way of the Stoics."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "goal",
+              "label": "Goal",
+              "text": "Complete the practical side of Aristotle, without which the Ethics hangs in the air."
+            },
+            {
+              "type": "list",
+              "kind": "questions",
+              "label": "Questions for reflection",
+              "items": [
+                "Does the Poetics answer Plato, or change the subject?",
+                "Can a Christian agree that man is by nature a political animal? Ask it again with the City of God open.",
+                "What would Aristotle make of education at home, by a parent?"
+              ]
+            },
+            {
+              "type": "list",
+              "kind": "study",
+              "label": "Suggested Greek textual study",
+              "items": [
+                "Translate Poetics 6, 1449b21–31, the definition of tragedy, and defend one rendering of κάθαρσις."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "secondary",
+              "label": "Secondary reading",
+              "text": "Jonathan Lear, Aristotle: The Desire to Understand — the whole Aristotle, as one argument."
+            },
+            {
+              "type": "list",
+              "kind": "prayer",
+              "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
+              "items": [
+                "Politics VIII asks what music does to the young. Choose what will be sung in your house this month."
+              ]
+            }
+          ],
+          "level": "cursoria"
+        },
+        {
+          "id": "u12b",
+          "kind": "unit",
+          "num": "Unit 12b",
+          "title": "The Garden: Epicurus and Lucretius",
+          "blocks": [
+            {
+              "type": "list",
+              "kind": "texts",
+              "label": "Texts",
+              "items": [
+                "Epicurus, Letter to Menoeceus and Principal Doctrines (Diogenes Laertius X.121–154).",
+                "Lucretius, De rerum natura I.1–328 and III, complete.",
+                "Κατὰ δύναμιν: Lucretius V.772–1457, the origins of life and of the city."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Primary editions",
+              "text": "Diogenes Laertius, vol. II — LCL 185 (Hicks). Lucretius — LCL 181 (Rouse–Smith)."
+            },
+            {
+              "type": "para",
+              "kind": "intensity",
+              "label": "Greek lectio",
+              "text": "Epicurus cursoria, the Letter to Menoeceus stataria. Lucretius in Latin."
+            },
+            {
+              "type": "para",
+              "kind": "scripture",
+              "label": "Scripture in parallel",
+              "text": "Acts 17:16–34 — Paul among Epicureans and Stoics, and what they laugh at. 1 Corinthians 15:32."
+            },
+            {
+              "type": "para",
+              "kind": "memo",
+              "label": "Ἀπὸ στήθους",
+              "text": "Letter to Menoeceus 125 — ὅταν μὲν ἡμεῖς ὦμεν, ὁ θάνατος οὐ πάρεστιν· ὅταν δὲ ὁ θάνατος παρῇ, τόθ' ἡμεῖς οὐκ ἐσμέν. In Latin, the proem: Aeneadum genetrīx, hominum dīvomque voluptās, alma Venus."
+            },
+            {
+              "type": "list",
+              "kind": "list",
+              "label": "Focus",
+              "items": [
+                "Pleasure as freedom from pain and trouble, which turns out to be an austere life.",
+                "Atoms and void: a world with gods in it who do nothing.",
+                "Lucretius III against the fear of death, beside the Phaedo and Tusculans I."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "goal",
+              "label": "Goal",
+              "text": "Meet the ancient case for a world without providence at full strength, and in great poetry, before reading the Fathers who argue against it."
+            },
+            {
+              "type": "list",
+              "kind": "questions",
+              "label": "Questions for reflection",
+              "items": [
+                "Is death nothing to us? Say where the argument fails, if it does.",
+                "Lucretius opens an atheist's poem with a prayer to Venus. Why?",
+                "What does the Garden offer that the Church also had to offer?"
+              ]
+            },
+            {
+              "type": "list",
+              "kind": "study",
+              "label": "Suggested Greek textual study",
+              "items": [
+                "Translate Letter to Menoeceus 124–127 on death, and set Lucretius III.830–869 beside it."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "secondary",
+              "label": "Secondary reading",
+              "text": "A. A. Long and D. N. Sedley, The Hellenistic Philosophers, vol. 1 — the sources for both schools, translated and discussed; used again at Unit 12c."
+            },
+            {
+              "type": "list",
+              "kind": "prayer",
+              "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
+              "items": [
+                "Epicurus tells his pupil to practise these things day and night, with a friend. Name the friend."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Latin partner",
+              "text": "Cicero, De finibus I–II, for and against Epicurus; and Lucretius himself. See the Latin–Greek pairs at the front of the plan."
+            }
+          ],
+          "level": "cursoria"
+        },
+        {
+          "id": "u12c",
+          "kind": "unit",
+          "num": "Unit 12c",
+          "title": "The Porch: Epictetus and Marcus Aurelius",
+          "path": true,
+          "blocks": [
+            {
+              "type": "list",
+              "kind": "texts",
+              "label": "Texts",
+              "items": [
+                "Epictetus, Enchiridion, complete, with Discourses I.1, I.6, and I.16.",
+                "Marcus Aurelius, Meditations II–IV.",
+                "Cleanthes, Hymn to Zeus — thirty-nine lines.",
+                "Κατὰ δύναμιν: Marcus, Meditations I — what he owed to each of his teachers and family."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Primary editions",
+              "text": "Epictetus — LCL 131 and 218 (Oldfather). Marcus — LCL 58 (Haines). Cleanthes — Long and Sedley, The Hellenistic Philosophers, 54I."
+            },
+            {
+              "type": "para",
+              "kind": "intensity",
+              "label": "Greek lectio",
+              "text": "Cursoria. Epictetus is easy Greek, close to that of the New Testament; Marcus is terse."
+            },
+            {
+              "type": "para",
+              "kind": "scripture",
+              "label": "Scripture in parallel",
+              "text": "Philippians 4:10–13 — I have learned to be content — and Acts 17:28, where Paul quotes a Stoic poet."
+            },
+            {
+              "type": "para",
+              "kind": "memo",
+              "label": "Ἀπὸ στήθους",
+              "text": "Enchiridion 1 — τῶν ὄντων τὰ μέν ἐστιν ἐφ' ἡμῖν, τὰ δὲ οὐκ ἐφ' ἡμῖν."
+            },
+            {
+              "type": "list",
+              "kind": "list",
+              "label": "Focus",
+              "items": [
+                "What is up to us and what is not: the whole of Epictetus in one distinction.",
+                "Providence, and the λόγος that runs through all things: the nearest pagan neighbour of Justin's seeds (Unit 16).",
+                "Philosophy as daily exercise: a slave's handbook and an emperor's notebook, which share a creed."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "goal",
+              "label": "Goal",
+              "text": "Receive the Stoic discipline that the ascetics inherit, from the two men who practised it in writing. The late Platonic schools began their own course with the Enchiridion."
+            },
+            {
+              "type": "list",
+              "kind": "questions",
+              "label": "Questions for reflection",
+              "items": [
+                "Is Stoic ἀπάθεια the same thing as the ἀπάθεια of Evagrius (Unit 37)?",
+                "What does Marcus do with grief, and is it enough?",
+                "Who is addressed in the Hymn to Zeus: a person, or the order of things?"
+              ]
+            },
+            {
+              "type": "list",
+              "kind": "study",
+              "label": "Suggested Greek textual study",
+              "items": [
+                "Translate Enchiridion 1 and Meditations II.1, and collect the terms πρόληψις, ὁρμή, ὄρεξις, and ἡγεμονικόν."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "secondary",
+              "label": "Secondary reading",
+              "text": "Pierre Hadot, La citadelle intérieure — Marcus read as a man doing exercises."
+            },
+            {
+              "type": "list",
+              "kind": "prayer",
+              "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
+              "items": [
+                "Marcus begins with thanks to the people who formed him. Write such a page, by name, and pray it."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Latin partner",
+              "text": "Seneca, Letters 41, 58, and 65; Gellius I.2 and XIX.1. See the Latin–Greek pairs at the front of the plan."
+            }
+          ],
+          "level": "cursoria"
+        },
+        {
           "id": "syn1",
           "kind": "synthesis",
           "num": "Synthesis",
@@ -1615,6 +2464,103 @@
               "text": "μῆνις versus θυμός — the Iliad's first word and the anatomy of wrath; περιαγωγή and μετάνοια — Plato's word for conversion and the Church's; the double life of δόξα, seeded here on the Divided Line and harvested at Stage 10, where the same word names the glory of God."
             }
           ]
+        },
+        {
+          "id": "br-roman-school",
+          "kind": "unit",
+          "num": "Bridge",
+          "title": "The Roman school: Cicero and Vergil",
+          "path": true,
+          "blocks": [
+            {
+              "type": "list",
+              "kind": "texts",
+              "label": "Texts",
+              "items": [
+                "Cicero, Tusculan Disputations I, complete — whether death is an evil, and whether the soul survives it.",
+                "Cicero, De natura deorum I.1–56, with the survey of the philosophers, and II, selections — the Epicurean and then the Stoic account of the gods.",
+                "Vergil, Aeneid VI, complete.",
+                "Vergil, Eclogue IV.",
+                "Κατὰ δύναμιν: Aeneid I, II, and IV — Troy, and the Dido for whom Augustine wept at school.",
+                "Κατὰ δύναμιν: Cicero, De officiis I, the four virtues — the moral handbook of the Latin West, imitated by Ambrose."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Primary editions",
+              "text": "Tusculan Disputations — LCL 141. De natura deorum — LCL 268. De officiis — LCL 30. Vergil, Eclogues and Aeneid I–VI — LCL 63."
+            },
+            {
+              "type": "para",
+              "kind": "para",
+              "label": "Latin lectio",
+              "text": "Cursoria; Aeneid VI.679–751 stataria, and aloud."
+            },
+            {
+              "type": "para",
+              "kind": "scripture",
+              "label": "Scripture in parallel",
+              "text": "Wisdom of Solomon 3:1–9 — the souls of the righteous are in the hand of God — beside Tusculans I and Anchises' speech. Isaiah 11:1–10 beside Eclogue IV."
+            },
+            {
+              "type": "para",
+              "kind": "memo",
+              "label": "Ἀπὸ στήθους",
+              "text": "In Latin, Aeneid VI.700–702: Ter cōnātus ibī collō dare bracchia circum; ter frūstrā comprēnsa manūs effūgit imāgō, pār levibus ventīs volucrīque simillima somnō. It is the embrace of Odyssey XI.204–208, already held from Unit 1. Κατὰ δύναμιν: VI.726–727 — Spīritus intus alit, tōtamque īnfūsa per artūs mēns agitat mōlem et magnō sē corpore miscet."
+            },
+            {
+              "type": "list",
+              "kind": "list",
+              "label": "Focus",
+              "items": [
+                "Cicero as the man who gave philosophy a Latin vocabulary. In Tusculans I he sends the reader to the Phaedo and translates the Phaedrus on the self-moving soul (I.53–54).",
+                "Anchises' speech (VI.724–751): Stoic spirit and Platonic purification and rebirth in one passage. Augustine quotes it against the Platonists in the City of God (X.30 and XIV.3).",
+                "Cicero's lost Hortensius, which turned the young Augustine to philosophy (Confessions III.4), and Dido, for whom he wept (Confessions I.13).",
+                "Eclogue IV and its Christian readers, from Constantine's Oration to the Saints onward."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "goal",
+              "label": "Goal",
+              "text": "Have in the ear the two authors on whom Augustine, and every educated Latin Christian after him, was raised, and see how the Greek schools of Part I sounded once they had been carried to Rome. The Latin Platonists (before Unit 45) take up from here."
+            },
+            {
+              "type": "list",
+              "kind": "questions",
+              "label": "Questions for reflection",
+              "items": [
+                "Cicero argues that death is no evil whether or not the soul survives. Does the argument need Plato at all?",
+                "Set Aeneas and Anchises beside Odysseus and Anticleia (Unit 1). What does Vergil's underworld know that Homer's does not?",
+                "Why do the souls in Anchises' speech want to return to bodies, and why does Augustine press that point against Porphyry?",
+                "Is the Christian reading of Eclogue IV an error, a use, or a discovery? Compare Justin's seeds of the Logos (Unit 16)."
+              ]
+            },
+            {
+              "type": "list",
+              "kind": "study",
+              "label": "Suggested Latin textual study",
+              "items": [
+                "Translate Aeneid VI.724–751. Mark which terms are Stoic and which Platonic, and give the Greek word behind each where you can."
+              ]
+            },
+            {
+              "type": "para",
+              "kind": "secondary",
+              "label": "Secondary reading",
+              "text": "Sabine MacCormack, The Shadows of Poetry: Vergil in the Mind of Augustine."
+            },
+            {
+              "type": "list",
+              "kind": "prayer",
+              "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
+              "items": [
+                "Aeneas asks to hold his father and cannot. Pray for your own dead by name once in this bridge, with Wisdom 3:1–9 as the reading."
+              ]
+            }
+          ],
+          "level": null
         },
         {
           "id": "br-philo",
@@ -2059,6 +3005,7 @@
           "kind": "unit",
           "num": "Unit 16",
           "title": "Justin Martyr: the seeds of the Logos",
+          "path": true,
           "blocks": [
             {
               "type": "list",
@@ -2727,6 +3674,7 @@
           "kind": "unit",
           "num": "Unit 22",
           "title": "Athanasius: Incarnation and deification",
+          "path": true,
           "blocks": [
             {
               "type": "list",
@@ -2820,6 +3768,7 @@
           "kind": "unit",
           "num": "Unit 23",
           "title": "Basil: paideia, creation, and the Holy Spirit",
+          "path": true,
           "blocks": [
             {
               "type": "list",
@@ -2988,6 +3937,7 @@
           "kind": "unit",
           "num": "Unit 25",
           "title": "Gregory of Nyssa: Life of Moses I",
+          "path": true,
           "blocks": [
             {
               "type": "list",
@@ -3437,6 +4387,12 @@
               "items": [
                 "Plotinus ascends through beauty toward intelligible form; Christian iconography claims that material form can participate in a personal economy of revelation. During the veneration of an icon already present in your liturgical life, consider both the kinship and the difference."
               ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Latin partner",
+              "text": "Augustine, Confessions VII. See the Latin–Greek pairs at the front of the plan."
             }
           ],
           "level": "cursoria"
@@ -3446,6 +4402,7 @@
           "kind": "unit",
           "num": "Unit 30",
           "title": "Plotinus on One, Nous, Soul, and the Good",
+          "path": true,
           "blocks": [
             {
               "type": "list",
@@ -3978,6 +4935,7 @@
           "kind": "unit",
           "num": "Unit 35",
           "title": "Dionysius: Mystical Theology and Proclean background",
+          "path": true,
           "blocks": [
             {
               "type": "list",
@@ -4283,6 +5241,12 @@
               "kind": "note",
               "label": "Edition and cross-reference",
               "text": "Cassian — Conférences VIII–XVII, SC 54 (Pichery), Latin with facing French; English in Ramsey, Ancient Christian Writers 57. He is also read in the Philokalia, vol. 1, so the Greek tradition kept him as one of its own."
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Latin partner",
+              "text": "Cassian, Conferences IX–X. See the Latin–Greek pairs at the front of the plan."
             }
           ],
           "level": "cursoria"
@@ -4625,6 +5589,7 @@
           "kind": "unit",
           "num": "Unit 41",
           "title": "Maximus: Mystagogy",
+          "path": true,
           "blocks": [
             {
               "type": "list",
@@ -4790,6 +5755,7 @@
           "kind": "unit",
           "num": "Unit 43",
           "title": "Maximus: Ambigua to John and the mature synthesis",
+          "path": true,
           "blocks": [
             {
               "type": "list",
@@ -4861,6 +5827,12 @@
               "items": [
                 "Maximus reads created beings as bearing logoi without reducing them to illustrations. During this unit, contemplate one created thing attentively and ask what the text permits you to say — and what it does not."
               ]
+            },
+            {
+              "type": "para",
+              "kind": "note",
+              "label": "Latin partner",
+              "text": "Eriugena's Latin version of the Ambigua to John, for one passage. See the Latin–Greek pairs at the front of the plan."
             }
           ],
           "level": "stataria"
@@ -5201,101 +6173,6 @@
       ],
       "units": [
         {
-          "id": "br-roman-school",
-          "kind": "unit",
-          "num": "Bridge",
-          "title": "The Roman school: Cicero and Vergil",
-          "blocks": [
-            {
-              "type": "list",
-              "kind": "texts",
-              "label": "Texts",
-              "items": [
-                "Cicero, Tusculan Disputations I, complete — whether death is an evil, and whether the soul survives it.",
-                "Cicero, De natura deorum II, selections — the Stoic case for providence and an ordered world.",
-                "Vergil, Aeneid VI, complete.",
-                "Vergil, Eclogue IV.",
-                "Κατὰ δύναμιν: Aeneid I, II, and IV — Troy, and the Dido for whom Augustine wept at school."
-              ]
-            },
-            {
-              "type": "para",
-              "kind": "note",
-              "label": "Primary editions",
-              "text": "Tusculan Disputations — LCL 141. De natura deorum — LCL 268. Vergil, Eclogues and Aeneid I–VI — LCL 63."
-            },
-            {
-              "type": "para",
-              "kind": "para",
-              "label": "Latin lectio",
-              "text": "Cursoria; Aeneid VI.679–751 stataria, and aloud."
-            },
-            {
-              "type": "para",
-              "kind": "scripture",
-              "label": "Scripture in parallel",
-              "text": "Wisdom of Solomon 3:1–9 — the souls of the righteous are in the hand of God — beside Tusculans I and Anchises' speech. Isaiah 11:1–10 beside Eclogue IV."
-            },
-            {
-              "type": "para",
-              "kind": "memo",
-              "label": "Ἀπὸ στήθους",
-              "text": "In Latin, Aeneid VI.700–702: Ter cōnātus ibī collō dare bracchia circum; ter frūstrā comprēnsa manūs effūgit imāgō, pār levibus ventīs volucrīque simillima somnō. It is the embrace of Odyssey XI.204–208, already held from Unit 1. Κατὰ δύναμιν: VI.726–727 — Spīritus intus alit, tōtamque īnfūsa per artūs mēns agitat mōlem et magnō sē corpore miscet."
-            },
-            {
-              "type": "list",
-              "kind": "list",
-              "label": "Focus",
-              "items": [
-                "Cicero as the man who gave philosophy a Latin vocabulary. In Tusculans I he sends the reader to the Phaedo and translates the Phaedrus on the self-moving soul (I.53–54).",
-                "Anchises' speech (VI.724–751): Stoic spirit and Platonic purification and rebirth in one passage. Augustine quotes it against the Platonists in the City of God (X.30 and XIV.3).",
-                "Cicero's lost Hortensius, which turned the young Augustine to philosophy (Confessions III.4), and Dido, for whom he wept (Confessions I.13).",
-                "Eclogue IV and its Christian readers, from Constantine's Oration to the Saints onward."
-              ]
-            },
-            {
-              "type": "para",
-              "kind": "goal",
-              "label": "Goal",
-              "text": "Have in the ear the two authors on whom Augustine, and every educated Latin Christian after him, was raised, and see how much Plato had already reached Rome before the Platonists of the next bridge."
-            },
-            {
-              "type": "list",
-              "kind": "questions",
-              "label": "Questions for reflection",
-              "items": [
-                "Cicero argues that death is no evil whether or not the soul survives. Does the argument need Plato at all?",
-                "Set Aeneas and Anchises beside Odysseus and Anticleia (Unit 1). What does Vergil's underworld know that Homer's does not?",
-                "Why do the souls in Anchises' speech want to return to bodies, and why does Augustine press that point against Porphyry?",
-                "Is the Christian reading of Eclogue IV an error, a use, or a discovery? Compare Justin's seeds of the Logos (Unit 16)."
-              ]
-            },
-            {
-              "type": "list",
-              "kind": "study",
-              "label": "Suggested Latin textual study",
-              "items": [
-                "Translate Aeneid VI.724–751. Mark which terms are Stoic and which Platonic, and give the Greek word behind each where you can."
-              ]
-            },
-            {
-              "type": "para",
-              "kind": "secondary",
-              "label": "Secondary reading",
-              "text": "Sabine MacCormack, The Shadows of Poetry: Vergil in the Mind of Augustine."
-            },
-            {
-              "type": "list",
-              "kind": "prayer",
-              "label": "Πρὸς προσευχὴν καὶ θεωρίαν",
-              "items": [
-                "Aeneas asks to hold his father and cannot. Pray for your own dead by name once in this bridge, with Wisdom 3:1–9 as the reading."
-              ]
-            }
-          ],
-          "level": null
-        },
-        {
           "id": "br-latin-platonists",
           "kind": "unit",
           "num": "Bridge",
@@ -5395,6 +6272,7 @@
           "kind": "unit",
           "num": "Unit 45",
           "title": "Augustine and the Platonists",
+          "path": true,
           "blocks": [
             {
               "type": "list",
@@ -5536,6 +6414,7 @@
           "kind": "unit",
           "num": "Unit 47",
           "title": "Boethius: the Consolation and the opuscula sacra",
+          "path": true,
           "blocks": [
             {
               "type": "list",
@@ -5706,6 +6585,7 @@
           "kind": "unit",
           "num": "Unit 49",
           "title": "Aquinas: basic Thomistic frame",
+          "path": true,
           "blocks": [
             {
               "type": "list",
@@ -7488,7 +8368,7 @@
           "type": "para",
           "kind": "para",
           "label": "",
-          "text": "Stage 12 marks completion of the core curriculum, and the final project launches from it, with Stage 13 as its immediate sequel. The four post-Maximian stages of Part III are integral to the plan. Stages 14 and 15 may be taken in either order; Stage 16 presupposes Stages 12 and 13 and profits from Stage 15; Stage 17 presupposes Stage 15 (Palamas) and follows Stage 16, whose final unit opens onto it. None is a prerequisite for beginning the translation apprenticeship. A core pass through a unit is sufficient to proceed; deep and research modes are chosen where the text, the Greek, or the eventual translation project warrants sustained return."
+          "text": "Whoever reads only the main path has done what the plan asks. Within the full plan, Stage 12 marks completion of the core curriculum, and the final project launches from it, with Stage 13 as its immediate sequel. The four post-Maximian stages of Part III are integral to the plan. Stages 14 and 15 may be taken in either order; Stage 16 presupposes Stages 12 and 13 and profits from Stage 15; Stage 17 presupposes Stage 15 (Palamas) and follows Stage 16, whose final unit opens onto it. None is a prerequisite for beginning the translation apprenticeship. A core pass through a unit is sufficient to proceed; deep and research modes are chosen where the text, the Greek, or the eventual translation project warrants sustained return."
         },
         {
           "type": "para",
@@ -7512,11 +8392,11 @@
           "type": "para",
           "kind": "para",
           "label": "",
-          "text": "The plan may culminate in a major project, but its form should emerge from the questions and competencies developed along the way. The primary option below is especially well matched to the stated goal; the alternatives indicate comparable levels of achievement rather than mandatory substitutes."
+          "text": "The plan may culminate in a major project, but its form should emerge from the questions and competencies developed along the way. The first option below is the one most fully prepared for; the alternatives are equals, and indicate comparable levels of achievement rather than mandatory substitutes."
         },
         {
           "type": "subhead",
-          "text": "Primary option — A pilot Greek-to-Bulgarian edition of the Ambigua to Thomas"
+          "text": "First option — A pilot Greek-to-Bulgarian edition of the Ambigua to Thomas"
         },
         {
           "type": "para",
@@ -7647,6 +8527,22 @@
               "t": "Hesiod, Theogony and Works and Days, with the Homeric Hymns — LCL 57 (Evelyn-White)."
             },
             {
+              "id": "aeschylus-oresteia",
+              "t": "Aeschylus, Oresteia — LCL 146 (Sommerstein)."
+            },
+            {
+              "id": "sophocles-plays",
+              "t": "Sophocles — LCL 20–21 (Lloyd-Jones)."
+            },
+            {
+              "id": "euripides-bacchae",
+              "t": "Euripides, Bacchae — LCL 495 (Kovacs)."
+            },
+            {
+              "id": "ovid-metamorphoses",
+              "t": "Ovid, Metamorphoses I–VIII — LCL 42."
+            },
+            {
               "id": "laks-most-early-greek",
               "t": "Laks & Most, Early Greek Philosophy, vols. II–VI — LCL 525–529."
             },
@@ -7672,6 +8568,22 @@
               "t": "Plato, Symposium — LCL 166 (Diotima's speech)."
             },
             {
+              "id": "plato-gorgias",
+              "t": "Plato, Gorgias — the older LCL 166 (Lamb)."
+            },
+            {
+              "id": "plato-phaedrus",
+              "t": "Plato, Phaedrus — LCL 166, new edition of 2022, which also has the Symposium; or the older LCL 36."
+            },
+            {
+              "id": "plato-sophist",
+              "t": "Plato, Sophist, with the Theaetetus — LCL 123."
+            },
+            {
+              "id": "euclid-elements",
+              "t": "Euclid, Elements I — Heath (Dover), or Fitzpatrick's free Greek–English text."
+            },
+            {
               "id": "aristotle-categories-interpretation",
               "t": "Aristotle, Categories and On Interpretation — LCL 325."
             },
@@ -7688,6 +8600,22 @@
               "t": "Aristotle, Nicomachean Ethics — LCL 73."
             },
             {
+              "id": "aristotle-politics",
+              "t": "Aristotle, Politics — LCL 264."
+            },
+            {
+              "id": "aristotle-rhetoric",
+              "t": "Aristotle, Rhetoric — LCL 193."
+            },
+            {
+              "id": "aristotle-poetics",
+              "t": "Aristotle, Poetics — LCL 199."
+            },
+            {
+              "id": "aristotle-posterior-analytics",
+              "t": "Aristotle, Posterior Analytics (optional) — LCL 391."
+            },
+            {
               "id": "aristotle-metaphysics",
               "t": "Aristotle, Metaphysics — LCL 271 and 287 (reused at Stage 14)."
             },
@@ -7698,6 +8626,69 @@
             {
               "id": "epictetus-enchiridion",
               "t": "Epictetus, Enchiridion — Boter's critical text; or Oldfather, Epictetus II, LCL 218 (any printing)."
+            },
+            {
+              "id": "epictetus-discourses",
+              "t": "Epictetus, Discourses — LCL 131 and 218."
+            },
+            {
+              "id": "marcus-meditations",
+              "t": "Marcus Aurelius, Meditations — LCL 58."
+            },
+            {
+              "id": "epicurus-diogenes-x",
+              "t": "Epicurus, in Diogenes Laertius X — LCL 185."
+            },
+            {
+              "id": "lucretius",
+              "t": "Lucretius, De rerum natura — LCL 181."
+            },
+            {
+              "id": "long-sedley-1",
+              "t": "Long and Sedley, The Hellenistic Philosophers, vol. 1 (Cambridge)."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "kind": "library",
+          "label": "The Roman school, and the Latin halves of the pairs",
+          "items": [
+            {
+              "id": "cicero-tusculans",
+              "t": "Cicero, Tusculan Disputations — LCL 141."
+            },
+            {
+              "id": "cicero-natura-deorum",
+              "t": "Cicero, De natura deorum — LCL 268."
+            },
+            {
+              "id": "cicero-de-officiis",
+              "t": "Cicero, De officiis — LCL 30."
+            },
+            {
+              "id": "cicero-de-finibus",
+              "t": "Cicero, De finibus — LCL 40."
+            },
+            {
+              "id": "cicero-de-oratore",
+              "t": "Cicero, De oratore I–II — LCL 348."
+            },
+            {
+              "id": "cicero-de-divinatione",
+              "t": "Cicero, De divinatione, with De amicitia (one story; optional) — LCL 154."
+            },
+            {
+              "id": "vergil-eclogues-aeneid",
+              "t": "Vergil, Eclogues and Aeneid I–VI — LCL 63."
+            },
+            {
+              "id": "gellius-attic-nights",
+              "t": "Gellius, Attic Nights — LCL 195, 200, and 212."
+            },
+            {
+              "id": "apuleius-metamorphoses",
+              "t": "Apuleius, Metamorphoses I–VI, for Cupid and Psyche — LCL 44."
             }
           ]
         },
@@ -8024,18 +9015,6 @@
           "kind": "library",
           "label": "Bridge: Stages 13–14",
           "items": [
-            {
-              "id": "cicero-tusculans",
-              "t": "Cicero, Tusculan Disputations — LCL 141."
-            },
-            {
-              "id": "cicero-natura-deorum",
-              "t": "Cicero, De natura deorum — LCL 268."
-            },
-            {
-              "id": "vergil-eclogues-aeneid",
-              "t": "Vergil, Eclogues and Aeneid I–VI — LCL 63."
-            },
             {
               "id": "calcidius-timaeus",
               "t": "Calcidius, On Plato's Timaeus — Magee, DOML 41, Latin with facing English."
@@ -8429,6 +9408,34 @@
             {
               "id": "sec-s1-annas",
               "t": "Annas, An Introduction to Plato's Republic."
+            },
+            {
+              "id": "sec-s1-vernant",
+              "t": "Vernant and Vidal-Naquet, Mythe et tragédie en Grèce ancienne."
+            },
+            {
+              "id": "sec-s1-dodds",
+              "t": "Dodds, Plato: Gorgias."
+            },
+            {
+              "id": "sec-s1-proclus-euclid",
+              "t": "Proclus, A Commentary on the First Book of Euclid's Elements — Morrow."
+            },
+            {
+              "id": "sec-s1-cornford",
+              "t": "Cornford, Plato's Theory of Knowledge."
+            },
+            {
+              "id": "sec-s1-lear",
+              "t": "Lear, Aristotle: The Desire to Understand."
+            },
+            {
+              "id": "sec-s1-hadot-citadelle",
+              "t": "Hadot, La citadelle intérieure."
+            },
+            {
+              "id": "sec-s1-maccormack",
+              "t": "MacCormack, The Shadows of Poetry: Vergil in the Mind of Augustine."
             }
           ]
         },
@@ -8594,10 +9601,6 @@
             {
               "id": "sec-s10-o-donnell",
               "t": "O'Donnell, Cassiodorus."
-            },
-            {
-              "id": "sec-s10-maccormack",
-              "t": "MacCormack, The Shadows of Poetry: Vergil in the Mind of Augustine (bridge, Stages 13–14)."
             },
             {
               "id": "sec-s10-gersh",
