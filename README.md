@@ -1,6 +1,6 @@
 # Paideia — Seeds of the Logos: study tracker
 
-A single-page study tracker for the *Paideia — Seeds of the Logos* reading plan (v8.0).
+A single-page study tracker for the *Paideia — Seeds of the Logos* reading plan (v8.2).
 Static site, no build step, no dependencies.
 
 ## Files
