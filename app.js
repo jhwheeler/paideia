@@ -35,6 +35,11 @@
   var open = {};
   var navOpen = false;
   var libNeededOnly = false;
+  var PATH_KEY = "paideia-main-path";
+  var pathOnly = false;
+  try {
+    pathOnly = localStorage.getItem(PATH_KEY) === "1";
+  } catch (e) {}
   var syncPanelOpen = false;
   var syncStatus = {
     state: sync.token && sync.gistId ? "idle" : "off",
@@ -533,6 +538,7 @@
               rows.push(
                 h("div", { class: "side-part" }, st.part.name.split(":")[0]),
               );
+            if (pathOnly && !onPath(st).length) return rows;
             rows.push(
               h(
                 "div",
@@ -1007,6 +1013,7 @@
         h(
           "div",
           { class: "unit-controls" },
+          u.path ? h("span", { class: "path-chip" }, "Main path") : null,
           u.level
             ? h("span", { class: "level-chip" }, "Greek: " + u.level)
             : null,
@@ -1046,7 +1053,13 @@
     );
   }
 
+  function onPath(st) {
+    return st.units.filter(function (u) {
+      return u.path;
+    });
+  }
   function stageSection(st, sc) {
+    var units = pathOnly ? onPath(st) : st.units;
     return h(
       "div",
       null,
@@ -1057,7 +1070,7 @@
           h("div", { class: "part-name" }, st.part.name),
           h("p", { class: "part-desc" }, st.part.desc),
         ),
-      h(
+      units.length > 0 && h(
         "section",
         { id: "stage-" + st.id, class: "stage" },
         h(
@@ -1074,7 +1087,7 @@
             return introBlock(st, b, bi);
           }),
         ),
-        h("div", { class: "unit-list" }, st.units.map(unitCard)),
+        h("div", { class: "unit-list" }, units.map(unitCard)),
       ),
     );
   }
@@ -1099,12 +1112,27 @@
           h(
             "div",
             { class: "page-sub" },
-            "Greek philosophy, Scripture, and the Fathers — from Homer to Holy Wisdom",
+            "Greek and Latin philosophy, Scripture, and the Fathers — from Homer to Holy Wisdom",
           ),
         ),
         h(
           "div",
           { class: "page-actions" },
+          h(
+            "button",
+            {
+              class: "btn-line " + (pathOnly ? "accent" : "neutral"),
+              "aria-pressed": String(pathOnly),
+              onclick: function () {
+                pathOnly = !pathOnly;
+                try {
+                  localStorage.setItem(PATH_KEY, pathOnly ? "1" : "0");
+                } catch (e) {}
+                render();
+              },
+            },
+            pathOnly ? "Showing main path" : "Show main path",
+          ),
           h(
             "button",
             {
